@@ -1,0 +1,2984 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.merfolk_player.idle": {
+      "loop": true,
+      "animation_length": 3.2,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.8": {
+              "vector": [0, 3, 0],
+              "easing": "easeOutSine"
+            },
+            "2.4": {
+              "vector": [0, -3, 0],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [2, -2, 2]
+            },
+            "1.6": {
+              "vector": [-1, 2, -3],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [2, -2, 2],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.8": {
+              "vector": [4, -2, 2],
+              "easing": "easeOutSine"
+            },
+            "2.4": {
+              "vector": [-4, 2, -2],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-2, -2, 0]
+            },
+            "1.6": {
+              "vector": [8, 3, 0],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-2, -2, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 1]
+            },
+            "0.8": {
+              "vector": [4, -6, 4],
+              "easing": "easeOutSine"
+            },
+            "2.4": {
+              "vector": [-4, 6, -2],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [0, 0, 1],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, -1]
+            },
+            "0.8": {
+              "vector": [4, 6, -4],
+              "easing": "easeOutSine"
+            },
+            "2.4": {
+              "vector": [-4, -6, 2],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [0, 0, -1],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-3, -4, 0]
+            },
+            "1.6": {
+              "vector": [3, 5, 0],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-3, -4, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-3, 4, 0]
+            },
+            "1.6": {
+              "vector": [3, -5, 0],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-3, 4, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.walk": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 8.4, 0]
+            },
+            "0.5": {
+              "vector": [0, -8.4, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [0, 8.4, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 14, -2]
+            },
+            "0.25": {
+              "vector": [0, 20, -2],
+              "easing": "easeOutSine"
+            },
+            "0.75": {
+              "vector": [0, 8, -2],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [0, 14, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [0, 14, -5]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, -6]
+            },
+            "0.5": {
+              "vector": [0, 0, -38],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [0, 0, -6],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-6, 6, -14]
+            },
+            "0.25": {
+              "vector": [-6, 4, -1],
+              "easing": "easeOutSine"
+            },
+            "0.75": {
+              "vector": [-6, 8, -27],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [-6, 6, -14],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [1, 19, -4]
+            },
+            "0.5": {
+              "vector": [1, 17, 24],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [1, 19, -4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [10, 25, -17]
+            },
+            "0.25": {
+              "vector": [7, 29, -21],
+              "easing": "easeOutSine"
+            },
+            "0.75": {
+              "vector": [13, 21, -13],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [10, 25, -17],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [13, -7, 0]
+            },
+            "0.5": {
+              "vector": [5, 3, 6],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [13, -7, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [13, 7, 0]
+            },
+            "0.5": {
+              "vector": [5, -3, -6],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [13, 7, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [1, -1.5, 0]
+            },
+            "0.25": {
+              "vector": [5, -6, 0],
+              "easing": "easeOutSine"
+            },
+            "0.75": {
+              "vector": [-3, 3, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [1, -1.5, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [1, 1.5, 0]
+            },
+            "0.25": {
+              "vector": [5, 6, 0],
+              "easing": "easeOutSine"
+            },
+            "0.75": {
+              "vector": [-3, -3, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.0": {
+              "vector": [1, 1.5, 0],
+              "easing": "easeInSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.run": {
+      "loop": true,
+      "animation_length": 0.6,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 14, 0]
+            },
+            "0.3": {
+              "vector": [0, -14, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [0, 14, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 14, -2]
+            },
+            "0.15": {
+              "vector": [0, 24, -2],
+              "easing": "easeOutSine"
+            },
+            "0.45": {
+              "vector": [0, 4, -2],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [0, 14, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [0, 14, -5]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, -6]
+            },
+            "0.3": {
+              "vector": [0, 0, -38],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [0, 0, -6],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-6, 6, -14]
+            },
+            "0.15": {
+              "vector": [-6, 4, -1],
+              "easing": "easeOutSine"
+            },
+            "0.45": {
+              "vector": [-6, 8, -27],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [-6, 6, -14],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [1, 19, -4]
+            },
+            "0.3": {
+              "vector": [1, 17, 24],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [1, 19, -4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [10, 25, -17]
+            },
+            "0.15": {
+              "vector": [7, 29, -21],
+              "easing": "easeOutSine"
+            },
+            "0.45": {
+              "vector": [13, 21, -13],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [10, 25, -17],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [13, -7, 0]
+            },
+            "0.3": {
+              "vector": [5, 3, 6],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [13, -7, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [13, 7, 0]
+            },
+            "0.3": {
+              "vector": [5, -3, -6],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [13, 7, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [1, -1.5, 0]
+            },
+            "0.15": {
+              "vector": [5, -6, 0],
+              "easing": "easeOutSine"
+            },
+            "0.45": {
+              "vector": [-3, 3, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [1, -1.5, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [1, 1.5, 0]
+            },
+            "0.15": {
+              "vector": [5, 6, 0],
+              "easing": "easeOutSine"
+            },
+            "0.45": {
+              "vector": [-3, -3, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [1, 1.5, 0],
+              "easing": "easeInSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.sneak": {
+      "loop": true,
+      "animation_length": 2.8,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [6, 2, 0]
+            },
+            "1.4": {
+              "vector": [6, -2, 0],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [6, 2, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [18, 11, -2]
+            },
+            "0.7": {
+              "vector": [18, 13, -2],
+              "easing": "easeOutSine"
+            },
+            "2.1": {
+              "vector": [18, 9, -2],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [18, 11, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [7, 8, -5]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "vector": [-13, 0, -12]
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-17, 6, -4]
+            },
+            "1.4": {
+              "vector": [-17, 6, -8],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-17, 6, -4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-7, 17, 16]
+            },
+            "0.7": {
+              "vector": [-7, 17, 18],
+              "easing": "easeOutSine"
+            },
+            "2.1": {
+              "vector": [-7, 17, 14],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-7, 17, 16],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [12, 18, -14]
+            },
+            "1.4": {
+              "vector": [6, 26, -12],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [12, 18, -14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [12, 8, 0]
+            },
+            "1.4": {
+              "vector": [7, 4, 2],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [12, 8, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [12, -8, 0]
+            },
+            "1.4": {
+              "vector": [7, -4, -2],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [12, -8, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.sneak_walk": {
+      "loop": true,
+      "animation_length": 1.4,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [6, 6, 0]
+            },
+            "0.7": {
+              "vector": [6, -6, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.4": {
+              "vector": [6, 6, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [18, 11, -2]
+            },
+            "0.35": {
+              "vector": [18, 17, -2],
+              "easing": "easeOutSine"
+            },
+            "1.05": {
+              "vector": [18, 5, -2],
+              "easing": "easeInOutSine"
+            },
+            "1.4": {
+              "vector": [18, 11, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [7, 8, -5]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "vector": [-13, 0, -12]
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-17, 6, 0]
+            },
+            "0.7": {
+              "vector": [-17, 6, -12],
+              "easing": "easeInOutSine"
+            },
+            "1.4": {
+              "vector": [-17, 6, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-7, 17, 16]
+            },
+            "0.35": {
+              "vector": [-7, 17, 22],
+              "easing": "easeOutSine"
+            },
+            "1.05": {
+              "vector": [-7, 17, 10],
+              "easing": "easeInOutSine"
+            },
+            "1.4": {
+              "vector": [-7, 17, 16],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [12, 18, -14]
+            },
+            "0.7": {
+              "vector": [6, 26, -12],
+              "easing": "easeInOutSine"
+            },
+            "1.4": {
+              "vector": [12, 18, -14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [12, 8, 0]
+            },
+            "0.7": {
+              "vector": [7, 4, 2],
+              "easing": "easeInOutSine"
+            },
+            "1.4": {
+              "vector": [12, 8, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [12, -8, 0]
+            },
+            "0.7": {
+              "vector": [7, -4, -2],
+              "easing": "easeInOutSine"
+            },
+            "1.4": {
+              "vector": [12, -8, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.jump": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 0.54,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.14": {
+              "vector": [4, 0, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.34": {
+              "vector": [-4, 0, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.54": {
+              "vector": [2, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.14": {
+              "vector": [9, 2, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.36": {
+              "vector": [-1, 8, -2],
+              "easing": "easeInOutSine"
+            },
+            "0.54": {
+              "vector": [3, 14, -2],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.14": {
+              "vector": [8, 1, -1],
+              "easing": "easeInOutSine"
+            },
+            "0.41": {
+              "vector": [-3, 14, -5],
+              "easing": "easeInOutSine"
+            },
+            "0.54": {
+              "vector": [5, 14, -5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.22": {
+              "vector": [-1, 0, -6],
+              "easing": "easeInOutSine"
+            },
+            "0.54": {
+              "vector": [4, 0, -31],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.23": {
+              "vector": [11, -1, -1],
+              "easing": "easeInOutSine"
+            },
+            "0.54": {
+              "vector": [-8, 6, -19],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.17": {
+              "vector": [-3, 2, -3],
+              "easing": "easeInOutSine"
+            },
+            "0.54": {
+              "vector": [-7, 13, 14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.25": {
+              "vector": [16, 7, -7],
+              "easing": "easeInOutSine"
+            },
+            "0.54": {
+              "vector": [-8, 25, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.fall": {
+      "loop": true,
+      "animation_length": 1.2,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "vector": [2, 0, 0]
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "vector": [3, 14, -2]
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [5, 14, -5]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "vector": [4, 0, -31]
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-8, 6, -19]
+            },
+            "0.6": {
+              "vector": [-2, 10, -10],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [-8, 6, -19],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-7.5, 18, 10]
+            },
+            "0.3": {
+              "vector": [-3, 18, 10],
+              "easing": "easeOutSine"
+            },
+            "0.9": {
+              "vector": [-12, 18, 10],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [-7.5, 18, 10],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-12, 25, -17]
+            },
+            "0.6": {
+              "vector": [6, 25, -17],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [-12, 25, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [7, -7, 16]
+            },
+            "0.6": {
+              "vector": [-2, -2, 9],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [7, -7, 16],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [7, 7, -16]
+            },
+            "0.6": {
+              "vector": [-2, 2, -9],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [7, 7, -16],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.land": {
+      "animation_length": 0.42,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [2, 0, 0]
+            },
+            "0.13": {
+              "vector": [4, 0, 0],
+              "easing": "easeOutQuad"
+            },
+            "0.42": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [3, 14, -2]
+            },
+            "0.13": {
+              "vector": [16, 11, -1],
+              "easing": "easeOutQuad"
+            },
+            "0.42": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [5, 14, -5]
+            },
+            "0.13": {
+              "vector": [6, 9, -4],
+              "easing": "easeOutQuad"
+            },
+            "0.42": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [4, 0, -31]
+            },
+            "0.13": {
+              "vector": [-10, 0, -14],
+              "easing": "easeOutQuad"
+            },
+            "0.42": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-8, 6, -19]
+            },
+            "0.13": {
+              "vector": [-17, 6, -7],
+              "easing": "easeOutQuad"
+            },
+            "0.42": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-7, 18, 10]
+            },
+            "0.13": {
+              "vector": [8, 18, 13],
+              "easing": "easeOutQuad"
+            },
+            "0.42": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-12, 25, -17]
+            },
+            "0.13": {
+              "vector": [26, 22, -17],
+              "easing": "easeOutQuad"
+            },
+            "0.42": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.idle_swim": {
+      "loop": true,
+      "animation_length": 2.8,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [14, 3, 0]
+            },
+            "1.4": {
+              "vector": [20, -3, 0],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [14, 3, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [1.5, 14, -2]
+            },
+            "0.7": {
+              "vector": [-4, 14, -2],
+              "easing": "easeOutSine"
+            },
+            "2.1": {
+              "vector": [7, 14, -2],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [1.5, 14, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [-9, 14, 0]
+            },
+            "1.4": {
+              "vector": [-20, 14, -10],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-9, 14, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [-13.5, 0, -22]
+            },
+            "0.7": {
+              "vector": [-6, 0, -13],
+              "easing": "easeOutSine"
+            },
+            "2.1": {
+              "vector": [-21, 0, -31],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-13.5, 0, -22],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-21, 6, -14]
+            },
+            "1.4": {
+              "vector": [-9, 6, -14],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-21, 6, -14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-12.5, 18, 10]
+            },
+            "0.7": {
+              "vector": [-23, 18, 10],
+              "easing": "easeOutSine"
+            },
+            "2.1": {
+              "vector": [-2, 18, 10],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-12.5, 18, 10],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [11, 16, -17]
+            },
+            "1.4": {
+              "vector": [-21, 34, -17],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [11, 16, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 1.6]
+            },
+            "0.7": {
+              "vector": [6.4, -9.6, 6.4],
+              "easing": "easeOutSine"
+            },
+            "2.1": {
+              "vector": [-6.4, 9.6, -3.2],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [0, 0, 1.6],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, -1.6]
+            },
+            "0.7": {
+              "vector": [6.4, 9.6, -6.4],
+              "easing": "easeOutSine"
+            },
+            "2.1": {
+              "vector": [-6.4, -9.6, 3.2],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [0, 0, -1.6],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-4.8, -6.4, 0]
+            },
+            "1.4": {
+              "vector": [4.8, 8, 0],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-4.8, -6.4, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-4.8, 6.4, 0]
+            },
+            "1.4": {
+              "vector": [4.8, -8, 0],
+              "easing": "easeInOutSine"
+            },
+            "2.8": {
+              "vector": [-4.8, 6.4, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.swim": {
+      "loop": true,
+      "animation_length": 1.36,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [6, 0, 0]
+            },
+            "0.68": {
+              "vector": [-3, 0, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [6, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [-13, 14, -2]
+            },
+            "0.34": {
+              "vector": [-7, 14, -2],
+              "easing": "easeOutSine"
+            },
+            "1.02": {
+              "vector": [-19, 14, -2],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-13, 14, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [-38, 14, -5]
+            },
+            "0.68": {
+              "vector": [-23, 14, -5],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-38, 14, -5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [-34.5, 0, -22]
+            },
+            "0.34": {
+              "vector": [-44, 0, -22],
+              "easing": "easeOutSine"
+            },
+            "1.02": {
+              "vector": [-25, 0, -22],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-34.5, 0, -22],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-15, 6, -14]
+            },
+            "0.68": {
+              "vector": [-39, 6, -14],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-15, 6, -14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-13.5, 18, 10]
+            },
+            "0.34": {
+              "vector": [0, 18, 10],
+              "easing": "easeOutSine"
+            },
+            "1.02": {
+              "vector": [-27, 18, 10],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-13.5, 18, 10],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-25, 25, -17]
+            },
+            "0.68": {
+              "vector": [9, 25, -17],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-25, 25, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [11.5, -2, -3.5]
+            },
+            "0.34": {
+              "vector": [18, 4, -12],
+              "easing": "easeOutSine"
+            },
+            "1.02": {
+              "vector": [5, -8, 5],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [11.5, -2, -3.5],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [11.5, 2, 3.5]
+            },
+            "0.34": {
+              "vector": [18, -4, 12],
+              "easing": "easeOutSine"
+            },
+            "1.02": {
+              "vector": [5, 8, -5],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [11.5, 2, 3.5],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Finlet_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-17, 12, -8]
+            },
+            "0.68": {
+              "vector": [13, -6, 4],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-17, 12, -8],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-17, -12, 8]
+            },
+            "0.68": {
+              "vector": [13, 6, -4],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [-17, -12, 8],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.34": {
+              "vector": [6, -7, 0],
+              "easing": "easeOutSine"
+            },
+            "1.02": {
+              "vector": [-6, 7, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.34": {
+              "vector": [6, 7, 0],
+              "easing": "easeOutSine"
+            },
+            "1.02": {
+              "vector": [-6, -7, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.36": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.swim_fast": {
+      "loop": true,
+      "animation_length": 0.72,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [7.8, 0, 0]
+            },
+            "0.36": {
+              "vector": [-3.9, 0, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [7.8, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [-12.7, 14, -2]
+            },
+            "0.18": {
+              "vector": [-4.9, 14, -2],
+              "easing": "easeOutSine"
+            },
+            "0.54": {
+              "vector": [-20.5, 14, -2],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-12.7, 14, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [-39.8, 14, -5]
+            },
+            "0.36": {
+              "vector": [-20.3, 14, -5],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-39.8, 14, -5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [-34.65, 0, -22]
+            },
+            "0.18": {
+              "vector": [-47, 0, -22],
+              "easing": "easeOutSine"
+            },
+            "0.54": {
+              "vector": [-22.3, 0, -22],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-34.65, 0, -22],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-11.7, 6, -14]
+            },
+            "0.36": {
+              "vector": [-42.9, 6, -14],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-11.7, 6, -14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-13.35, 18, 10]
+            },
+            "0.18": {
+              "vector": [4.2, 18, 10],
+              "easing": "easeOutSine"
+            },
+            "0.54": {
+              "vector": [-30.9, 18, 10],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-13.35, 18, 10],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-30.7, 25, -17]
+            },
+            "0.36": {
+              "vector": [13.5, 25, -17],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-30.7, 25, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [11.5, -2, -3.5]
+            },
+            "0.18": {
+              "vector": [18, 4, -12],
+              "easing": "easeOutSine"
+            },
+            "0.54": {
+              "vector": [5, -8, 5],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [11.5, -2, -3.5],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [11.5, 2, 3.5]
+            },
+            "0.18": {
+              "vector": [18, -4, 12],
+              "easing": "easeOutSine"
+            },
+            "0.54": {
+              "vector": [5, 8, -5],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [11.5, 2, 3.5],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Finlet_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-17, 12, -8]
+            },
+            "0.36": {
+              "vector": [13, -6, 4],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-17, 12, -8],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-17, -12, 8]
+            },
+            "0.36": {
+              "vector": [13, 6, -4],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [-17, -12, 8],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.18": {
+              "vector": [6, -7, 0],
+              "easing": "easeOutSine"
+            },
+            "0.54": {
+              "vector": [-6, 7, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.18": {
+              "vector": [6, 7, 0],
+              "easing": "easeOutSine"
+            },
+            "0.54": {
+              "vector": [-6, -7, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.72": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.climb": {
+      "loop": true,
+      "animation_length": 1.2,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [4, 0, 4]
+            },
+            "0.6": {
+              "vector": [4, 0, -4],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [4, 0, 4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [4, 14, -2]
+            },
+            "0.3": {
+              "vector": [4, 14, 4],
+              "easing": "easeOutSine"
+            },
+            "0.9": {
+              "vector": [4, 14, -8],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [4, 14, -2],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [2, 14, -5]
+            },
+            "0.6": {
+              "vector": [9, 14, -5],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [2, 14, -5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "vector": [-8, 0, -22]
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 6, -14]
+            },
+            "0.3": {
+              "vector": [0, 6, -27],
+              "easing": "easeOutSine"
+            },
+            "0.9": {
+              "vector": [0, 6, -1],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [0, 6, -14],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-9, 18, 1]
+            },
+            "0.6": {
+              "vector": [-9, 18, 19],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [-9, 18, 1],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [13.5, 25, -17]
+            },
+            "0.3": {
+              "vector": [6, 23, -9],
+              "easing": "easeOutSine"
+            },
+            "0.9": {
+              "vector": [21, 27, -25],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [13.5, 25, -17],
+              "easing": "easeInSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.sit": {
+      "loop": true,
+      "animation_length": 3.2,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "vector": [-114, 0, 0]
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "vector": [-28, 14, -2]
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [-27, 14, -5]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "vector": [-23, 0, -22]
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-3, 6, -14]
+            },
+            "1.6": {
+              "vector": [0, 6, -8],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-3, 6, -14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [16, 18, 10.0]
+            },
+            "0.8": {
+              "vector": [18, 17, 13.5],
+              "easing": "easeOutSine"
+            },
+            "2.4": {
+              "vector": [14, 19, 6.5],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [16, 18, 10.0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [29, 25, -17]
+            },
+            "1.6": {
+              "vector": [33, 18, -8],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [29, 25, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-26, -18, -5]
+            },
+            "1.6": {
+              "vector": [-23, -24, 1],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-26, -18, -5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-26, 18, 5]
+            },
+            "1.6": {
+              "vector": [-23, 24, -1],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-26, 18, 5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-20, -26, -7]
+            },
+            "1.6": {
+              "vector": [-17, -24, -5],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-20, -26, -7],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-20, 26, 7]
+            },
+            "1.6": {
+              "vector": [-17, 24, 5],
+              "easing": "easeInOutSine"
+            },
+            "3.2": {
+              "vector": [-20, 26, 7],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "SailUpper": {
+          "rotation": {
+            "vector": [0, -89, 0]
+          }
+        },
+        "SailBend": {
+          "rotation": {
+            "vector": [0, -89, 0]
+          }
+        },
+        "SailMiddle": {
+          "rotation": {
+            "vector": [0, -89, 0]
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.ride": {
+      "loop": true,
+      "animation_length": 2,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "vector": [0, 0, 96]
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "vector": [-14, 14, -12]
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [-30, 14, -46]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "vector": [-21, 0, -57]
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [5, 6, -22]
+            },
+            "1.0": {
+              "vector": [1, 4, -20],
+              "easing": "easeInOutSine"
+            },
+            "2.0": {
+              "vector": [5, 6, -22],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [18, 18.0, 9]
+            },
+            "0.5": {
+              "vector": [19, 16.5, 7],
+              "easing": "easeOutSine"
+            },
+            "1.5": {
+              "vector": [17, 19.5, 11],
+              "easing": "easeInOutSine"
+            },
+            "2.0": {
+              "vector": [18, 18.0, 9],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [18, 25, -17]
+            },
+            "1.0": {
+              "vector": [11, 27, -21],
+              "easing": "easeInOutSine"
+            },
+            "2.0": {
+              "vector": [18, 25, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.elytra": {
+      "loop": true,
+      "animation_length": 1.8,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "vector": [4, 0, 0]
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "vector": [-11, 14, -2]
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [-36, 14, -5]
+            },
+            "0.9": {
+              "vector": [-31, 14, -5],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [-36, 14, -5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [-33, 0, -22]
+            },
+            "0.45": {
+              "vector": [-29, 0, -22],
+              "easing": "easeOutSine"
+            },
+            "1.35": {
+              "vector": [-37, 0, -22],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [-33, 0, -22],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [-19, 6, -14]
+            },
+            "0.9": {
+              "vector": [-31, 6, -14],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [-19, 6, -14],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-14, 18, 10]
+            },
+            "0.45": {
+              "vector": [-22, 18, 10],
+              "easing": "easeOutSine"
+            },
+            "1.35": {
+              "vector": [-6, 18, 10],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [-14, 18, 10],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-19, 25, -17]
+            },
+            "0.9": {
+              "vector": [6, 25, -17],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [-19, 25, -17],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [18, 9, -7]
+            },
+            "0.9": {
+              "vector": [10, 7, -9],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [18, 9, -7],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [18, -9, 7]
+            },
+            "0.9": {
+              "vector": [10, -7, 9],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [18, -9, 7],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.attack": {
+      "animation_length": 0.43,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.14": {
+              "vector": [0, -9, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.3": {
+              "vector": [0, 7, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.43": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.17": {
+              "vector": [8, -1, -3],
+              "easing": "easeInOutSine"
+            },
+            "0.34": {
+              "vector": [9, 2, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.43": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.18": {
+              "vector": [8, -3, 2],
+              "easing": "easeInOutSine"
+            },
+            "0.34": {
+              "vector": [9, 2, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.43": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.attack_left": {
+      "animation_length": 0.43,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.14": {
+              "vector": [0, 9, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.3": {
+              "vector": [0, -7, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.43": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.17": {
+              "vector": [8, 1, 3],
+              "easing": "easeInOutSine"
+            },
+            "0.34": {
+              "vector": [9, -2, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.43": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.18": {
+              "vector": [8, 3, 2],
+              "easing": "easeInOutSine"
+            },
+            "0.34": {
+              "vector": [9, -2, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.43": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.mine": {
+      "loop": true,
+      "animation_length": 0.48,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.12": {
+              "vector": [0, -5, 0],
+              "easing": "easeOutSine"
+            },
+            "0.36": {
+              "vector": [0, 5, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.48": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [5, -4, 1]
+            },
+            "0.24": {
+              "vector": [2, 1, 1],
+              "easing": "easeInOutSine"
+            },
+            "0.48": {
+              "vector": [5, -4, 1],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.eat": {
+      "loop": true,
+      "animation_length": 0.56,
+      "bones": {
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [2, -0.5, 0]
+            },
+            "0.14": {
+              "vector": [3, -2, 1],
+              "easing": "easeOutSine"
+            },
+            "0.42": {
+              "vector": [1, 1, -1],
+              "easing": "easeInOutSine"
+            },
+            "0.56": {
+              "vector": [2, -0.5, 0],
+              "easing": "easeInSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.shield": {
+      "loop": true,
+      "animation_length": 1.8,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, -3, 0]
+            },
+            "0.45": {
+              "vector": [0, -5, 0],
+              "easing": "easeOutSine"
+            },
+            "1.35": {
+              "vector": [0, -1, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [0, -3, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [2, -0.9, 0.9]
+            },
+            "0.9": {
+              "vector": [-1, 0.9, -1.35],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [2, -0.9, 0.9],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.45": {
+              "vector": [1.8, -0.9, 0.9],
+              "easing": "easeOutSine"
+            },
+            "1.35": {
+              "vector": [-1.8, 0.9, -0.9],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-0.9, -0.9, 0]
+            },
+            "0.9": {
+              "vector": [3.6, 1.35, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.8": {
+              "vector": [-0.9, -0.9, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.bow": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 0.94,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.94": {
+              "vector": [0, 12, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.6": {
+              "vector": [9, 5, 4],
+              "easing": "easeInOutSine"
+            },
+            "0.94": {
+              "vector": [5, -1, 1],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.crossbow": {
+      "loop": true,
+      "animation_length": 1.9,
+      "bones": {
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [2, -0.9, 0.9]
+            },
+            "0.95": {
+              "vector": [-1, 0.9, -1.35],
+              "easing": "easeInOutSine"
+            },
+            "1.9": {
+              "vector": [2, -0.9, 0.9],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.48": {
+              "vector": [1.8, -0.9, 0.9],
+              "easing": "easeOutSine"
+            },
+            "1.43": {
+              "vector": [-1.8, 0.9, -0.9],
+              "easing": "easeInOutSine"
+            },
+            "1.9": {
+              "vector": [0, 0, 0],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-0.9, -0.9, 0]
+            },
+            "0.95": {
+              "vector": [3.6, 1.35, 0],
+              "easing": "easeInOutSine"
+            },
+            "1.9": {
+              "vector": [-0.9, -0.9, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.throw": {
+      "animation_length": 0.65,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.29": {
+              "vector": [0, 12, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.52": {
+              "vector": [0, -9, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.65": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.29": {
+              "vector": [12, 5, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.65": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.hurt": {
+      "animation_length": 0.4,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.1": {
+              "vector": [0, -9, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.18": {
+              "vector": [11, 8, 2],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.25": {
+              "vector": [11, 12, 9],
+              "easing": "easeInOutSine"
+            },
+            "0.4": {
+              "vector": [0, 0, 0],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.sleep": {
+      "loop": true,
+      "animation_length": 4,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "vector": [5, 0, 0]
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "vector": [-18, 14, -2]
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "vector": [-33, 14, 3]
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "vector": [-35, 0, -10]
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "vector": [-25, 6, -24]
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [-18, 18, -3]
+            },
+            "2.0": {
+              "vector": [-21, 18, -7],
+              "easing": "easeInOutSine"
+            },
+            "4.0": {
+              "vector": [-18, 18, -3],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [-15, 25, -10.5]
+            },
+            "1.0": {
+              "vector": [-13, 25, -13],
+              "easing": "easeOutSine"
+            },
+            "3.0": {
+              "vector": [-17, 25, -8],
+              "easing": "easeInOutSine"
+            },
+            "4.0": {
+              "vector": [-15, 25, -10.5],
+              "easing": "easeInSine"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-20, -16, -4]
+            },
+            "2.0": {
+              "vector": [-23, -18, -3],
+              "easing": "easeInOutSine"
+            },
+            "4.0": {
+              "vector": [-20, -16, -4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-20, 16, 4]
+            },
+            "2.0": {
+              "vector": [-23, 18, 3],
+              "easing": "easeInOutSine"
+            },
+            "4.0": {
+              "vector": [-20, 16, 4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [-18, -15, -4]
+            },
+            "2.0": {
+              "vector": [-19, -17, -3],
+              "easing": "easeInOutSine"
+            },
+            "4.0": {
+              "vector": [-18, -15, -4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [-18, 15, 4]
+            },
+            "2.0": {
+              "vector": [-19, 17, 3],
+              "easing": "easeInOutSine"
+            },
+            "4.0": {
+              "vector": [-18, 15, 4],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "SailUpper": {
+          "rotation": {
+            "vector": [0, -89, 0]
+          }
+        },
+        "SailBend": {
+          "rotation": {
+            "vector": [0, -89, 0]
+          }
+        },
+        "SailMiddle": {
+          "rotation": {
+            "vector": [0, -89, 0]
+          }
+        }
+      }
+    },
+    "animation.merfolk_player.death": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.22,
+      "bones": {
+        "TailBase": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.27": {
+              "vector": [3, 0, 0],
+              "easing": "easeInOutSine"
+            },
+            "0.66": {
+              "vector": [39, 0, 0],
+              "easing": "easeInSine"
+            },
+            "0.93": {
+              "vector": [83, 0, 0],
+              "easing": "easeInQuad"
+            }
+          }
+        },
+        "TailUpper": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.27": {
+              "vector": [11, 4, -2],
+              "easing": "easeInOutSine"
+            },
+            "0.66": {
+              "vector": [15, 9, -1],
+              "easing": "easeInSine"
+            },
+            "0.97": {
+              "vector": [-9, 14, -2],
+              "easing": "easeInQuad"
+            }
+          }
+        },
+        "TailBend": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.27": {
+              "vector": [7, 6, -2],
+              "easing": "easeInOutSine"
+            },
+            "0.66": {
+              "vector": [-5, 11, -4],
+              "easing": "easeInSine"
+            },
+            "1.02": {
+              "vector": [-30, 14, 1],
+              "easing": "easeInQuad"
+            }
+          }
+        },
+        "TailMid": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.27": {
+              "vector": [-5, 0, -8],
+              "easing": "easeInOutSine"
+            },
+            "0.66": {
+              "vector": [-20, 0, -14],
+              "easing": "easeInSine"
+            },
+            "1.07": {
+              "vector": [-36, 0, -11],
+              "easing": "easeInQuad"
+            }
+          }
+        },
+        "TailLower": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.27": {
+              "vector": [-1, 6, -2],
+              "easing": "easeInOutSine"
+            },
+            "0.66": {
+              "vector": [-22, 6, -2],
+              "easing": "easeInSine"
+            },
+            "1.12": {
+              "vector": [-25, 6, -6],
+              "easing": "easeInQuad"
+            }
+          }
+        },
+        "TailTip": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.27": {
+              "vector": [1, 9, 17],
+              "easing": "easeInOutSine"
+            },
+            "0.66": {
+              "vector": [-25, 16, 5],
+              "easing": "easeInSine"
+            },
+            "1.17": {
+              "vector": [-11, 18, 4],
+              "easing": "easeInQuad"
+            }
+          }
+        },
+        "Fluke": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.27": {
+              "vector": [6, 12, -13],
+              "easing": "easeInOutSine"
+            },
+            "0.66": {
+              "vector": [-9, 33, -17],
+              "easing": "easeInSine"
+            },
+            "1.21": {
+              "vector": [1, 21, -14],
+              "easing": "easeInQuad"
+            }
+          }
+        },
+        "HipFin_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.88": {
+              "vector": [-20, -18, 5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_R": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "1.02": {
+              "vector": [-8, -14, 1],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "HipFin_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "0.88": {
+              "vector": [-20, 18, -5],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "Finlet_L": {
+          "rotation": {
+            "0.0": {
+              "vector": [0, 0, 0]
+            },
+            "1.02": {
+              "vector": [-8, 14, -1],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    }
+  },
+  "geckolib_format_version": 2
+}

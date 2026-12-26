@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#tensura_tno:regions_unexplored_rare_palm_biomes",
+  "features": "tensura:palm_tree_rare",
+  "step": "vegetal_decoration"
+}

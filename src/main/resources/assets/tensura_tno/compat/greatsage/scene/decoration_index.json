@@ -1,0 +1,11 @@
+{
+  "Failure ": "tensura_tno.greatsage.scene.decoration.failure.word",
+  "Failure Failure Failure Failure Failure Failure ": "tensura_tno.greatsage.scene.decoration.failure.row",
+  "Attached": "tensura_tno.greatsage.scene.decoration.attached",
+  "成": "tensura_tno.greatsage.scene.decoration.success.left",
+  "功": "tensura_tno.greatsage.scene.decoration.success.right",
+  "獲": "tensura_tno.greatsage.scene.decoration.acquired.left",
+  "得": "tensura_tno.greatsage.scene.decoration.acquired.right",
+  "統": "tensura_tno.greatsage.scene.decoration.fusion.left",
+  "合": "tensura_tno.greatsage.scene.decoration.fusion.right"
+}

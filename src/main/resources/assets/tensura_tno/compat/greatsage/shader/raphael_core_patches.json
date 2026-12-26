@@ -1,0 +1,52 @@
+[
+  {
+    "before": "vec2(0.052, 0.285) * s",
+    "after": "vec2(0.052, 0.026 + 0.037 * float(T_UNIQUE.y)) * s",
+    "count": 1
+  },
+  {
+    "before": "textV(cu / em2, T_UNIQUE, 7.0,",
+    "after": "textV(cu / em2, T_UNIQUE, float(T_UNIQUE.y),",
+    "count": 1
+  },
+  {
+    "before": "float typed = (T - 2.52) / 0.07;",
+    "after": "float typed = (T - 2.52) / 0.07 * (float(T_GREAT.y + T_SAGE.y) / 9.0);",
+    "count": 1
+  },
+  {
+    "before": "vec2(-0.375, 0.0) * s",
+    "after": "vec2(-0.22 * s - 0.5 * W_GREAT * em3, 0.0)",
+    "count": 1
+  },
+  {
+    "before": "vec2(0.37, 0.0) * s",
+    "after": "vec2(0.22 * s + 0.5 * W_SAGE * em3, 0.0)",
+    "count": 1
+  },
+  {
+    "before": "typed - 5.0",
+    "after": "typed - float(T_GREAT.y)",
+    "count": 1
+  },
+  {
+    "before": "float typed = (T - 5.19) / 0.075;",
+    "after": "float typed = (T - 5.19) / 0.075 * (float(T_REQ1.y + T_REQ2.y) / 9.0);",
+    "count": 1
+  },
+  {
+    "before": "typed - 4.0",
+    "after": "typed - float(T_REQ1.y)",
+    "count": 1
+  },
+  {
+    "before": "float typed = (T - start) / 0.04;",
+    "after": "float typed = (T - start) / 0.04 * (float(T_UNIQUE.y + (second ? T_CHOUSEN.y : T_JURI.y)) / 16.0);",
+    "count": 1
+  },
+  {
+    "before": "typed - 7.0",
+    "after": "typed - float(T_UNIQUE.y)",
+    "count": 2
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "eldergrove:eldergrove",
+      "required": false
+    },
+    {
+      "id": "eldergrove:tainted_grove",
+      "required": false
+    }
+  ]
+}

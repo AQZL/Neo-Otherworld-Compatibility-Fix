@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "justenoughbreeding"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tensura"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "tensura",
+  "input_entity": "tensura:tempest_serpent",
+  "inputs": [
+    {
+      "tag": "minecraft:meat"
+    },
+    {
+      "tag": "minecraft:fishes"
+    }
+  ],
+  "tamed": true
+}

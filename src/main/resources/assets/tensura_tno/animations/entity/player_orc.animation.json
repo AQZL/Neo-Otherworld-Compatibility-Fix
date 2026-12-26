@@ -1,0 +1,812 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.orc.idle": {
+			"loop": true,
+			"animation_length": 3,
+			"bones": {
+				"All": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"head": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"Chest": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"Belly": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"RightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"1.5": {
+							"vector": [0, 0, 2.5]
+						},
+						"3.0": {
+							"vector": [0, 0, 0]
+						}
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"RightEar": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"1.5": {
+							"vector": [0, 0, 1]
+						},
+						"3.0": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"1.5": {
+							"vector": [0, 0, -2.5]
+						},
+						"3.0": {
+							"vector": [0, 0, 0]
+						}
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		},
+		"animation.orc.walk": {
+			"loop": true,
+			"animation_length": 0.75,
+			"bones": {
+				"RightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-40, 0, 0]
+						},
+						"0.375": {
+							"vector": [40, 0, 0]
+						},
+						"0.75": {
+							"vector": [-40, 0, 0]
+						}
+					}
+				},
+				"head": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [40, 0, 0]
+						},
+						"0.375": {
+							"vector": [-40, 0, 0]
+						},
+						"0.75": {
+							"vector": [40, 0, 0]
+						}
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [-40, 0, 0]
+						},
+						"0.375": {
+							"vector": [40, 0, 0]
+						},
+						"0.75": {
+							"vector": [-40, 0, 0]
+						}
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [40, 0, 0]
+						},
+						"0.375": {
+							"vector": [-40, 0, 0]
+						},
+						"0.75": {
+							"vector": [40, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.orc.run": {
+			"loop": true,
+			"animation_length": 0.5,
+			"bones": {
+				"RightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-40, 0, 0]
+						},
+						"0.25": {
+							"vector": [40, 0, 0]
+						},
+						"0.5": {
+							"vector": [-40, 0, 0]
+						}
+					}
+				},
+				"head": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [40, 0, 0]
+						},
+						"0.25": {
+							"vector": [-40, 0, 0]
+						},
+						"0.5": {
+							"vector": [40, 0, 0]
+						}
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [-40, 0, 0]
+						},
+						"0.25": {
+							"vector": [40, 0, 0]
+						},
+						"0.5": {
+							"vector": [-40, 0, 0]
+						}
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [40, 0, 0]
+						},
+						"0.25": {
+							"vector": [-40, 0, 0]
+						},
+						"0.5": {
+							"vector": [40, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.orc.swim": {
+			"loop": true,
+			"animation_length": 1.25,
+			"bones": {
+				"All": {
+					"rotation": {
+						"vector": [90, 0, 0]
+					},
+					"position": {
+						"vector": [0, -26, -10]
+					}
+				},
+				"RightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-90, 0, 0]
+						},
+						"0.4167": {
+							"vector": [-180, 0, 0]
+						},
+						"0.8333": {
+							"vector": [-180, 0, -90]
+						},
+						"1.25": {
+							"vector": [-90, 0, 0]
+						}
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-90, 0, 0]
+						},
+						"0.4167": {
+							"vector": [-180, 0, 0]
+						},
+						"0.8333": {
+							"vector": [-180, 0, 90]
+						},
+						"1.25": {
+							"vector": [-90, 0, 0]
+						}
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [30, 0, 0]
+						},
+						"0.625": {
+							"vector": [-30, 0, 0]
+						},
+						"1.25": {
+							"vector": [30, 0, 0]
+						}
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [-30, 0, 0]
+						},
+						"0.625": {
+							"vector": [30, 0, 0]
+						},
+						"1.25": {
+							"vector": [-30, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.orc.sit": {
+			"loop": true,
+			"animation_length": 3,
+			"bones": {
+				"RightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-45, 0, 0]
+						},
+						"1.5": {
+							"vector": [-47.47282, 1.84293, 1.68956]
+						},
+						"3.0": {
+							"vector": [-45, 0, 0]
+						}
+					},
+					"position": {
+						"vector": [0, -0.2, 0]
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-45, 0, 0]
+						},
+						"1.5": {
+							"vector": [-42.47283, -1.68868, -1.84373]
+						},
+						"3.0": {
+							"vector": [-45, 0, 0]
+						}
+					},
+					"position": {
+						"vector": [0, -0.2, 0]
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"vector": [-90, 12.5, 0]
+					},
+					"position": {
+						"vector": [0, 1, 0]
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"vector": [-90, -12.5, 0]
+					},
+					"position": {
+						"vector": [0, 1, 0]
+					}
+				},
+				"All": {
+					"position": {
+						"vector": [0, -15, 0]
+					}
+				}
+			}
+		},
+		"animation.orc.attack": {
+			"animation_length": 0.375,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscRightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.125": {
+							"vector": [-90, 25, 0]
+						},
+						"0.25": {
+							"vector": [-61.32993, -21.61931, -3.71715]
+						},
+						"0.375": {
+							"vector": [0, 0, 0]
+						}
+					},
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.25": {
+							"vector": [0, 0, -2]
+						},
+						"0.375": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.orc.shield": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.5,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscLeftArm": {
+					"rotation": {
+						"vector": [-57.50001, 25, 0.00003]
+					},
+					"position": {
+						"vector": [0, -0.25, 0]
+					}
+				}
+			}
+		},
+		"animation.orc.crossbow": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 1.25,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscLeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-65.59416, 25.424, 2.39857]
+						},
+						"1.25": {
+							"vector": [-63.54603, 50.20059, 17.7866]
+						}
+					}
+				},
+				"MiscRightArm": {
+					"rotation": {
+						"vector": [-53.4719, -38.80131, -7.55941]
+					},
+					"position": {
+						"vector": [0, -0.25, 0]
+					}
+				}
+			}
+		},
+		"animation.orc.spear": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 1,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscRightArm": {
+					"rotation": {
+						"vector": [-180, 0, 0]
+					}
+				}
+			}
+		},
+		"animation.orc.crouch_walk": {
+			"loop": true,
+			"animation_length": 0.75,
+			"bones": {
+				"RightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-40, 0, 0]
+						},
+						"0.375": {
+							"vector": [40, 0, 0]
+						},
+						"0.75": {
+							"vector": [-40, 0, 0]
+						}
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [40, 0, 0]
+						},
+						"0.375": {
+							"vector": [-40, 0, 0]
+						},
+						"0.75": {
+							"vector": [40, 0, 0]
+						}
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"0.0": {
+							"vector": [-40, 0, 0]
+						},
+						"0.375": {
+							"vector": [40, 0, 0]
+						},
+						"0.75": {
+							"vector": [-40, 0, 0]
+						}
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [40, 0, 0]
+						},
+						"0.375": {
+							"vector": [-40, 0, 0]
+						},
+						"0.75": {
+							"vector": [40, 0, 0]
+						}
+					}
+				},
+				"Chest": {
+					"rotation": {
+						"vector": [20, 0, 0]
+					},
+					"position": {
+						"vector": [0, -0.9, -0.9]
+					}
+				},
+				"Belly": {
+					"rotation": {
+						"vector": [17.5, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, 1]
+					}
+				}
+			}
+		},
+		"animation.orc.new": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.3333,
+			"bones": {
+				"Chest": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.125": [20, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, -0.9, -0.9]
+					}
+				},
+				"Belly": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.125": [17.5, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 0, 1]
+					}
+				}
+			}
+		},
+		"animation.orc.attack_mirror": {
+			"animation_length": 0.375,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscLeftArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.125": {
+							"vector": [-90, -25, 0]
+						},
+						"0.25": {
+							"vector": [-61.32993, 21.61931, 3.71715]
+						},
+						"0.375": {
+							"vector": [0, 0, 0]
+						}
+					},
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.25": {
+							"vector": [0, 0, -2]
+						},
+						"0.375": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"animation.orc.shield_mirror": {
+			"animation_length": 0.5,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscRightArm": {
+					"rotation": {
+						"vector": [
+							-57.50001,
+							-25,
+							-3e-05
+						]
+					},
+					"position": {
+						"vector": [0, -0.25, 0]
+					}
+				}
+			},
+			"loop": "hold_on_last_frame"
+		},
+		"animation.orc.crossbow_mirror": {
+			"animation_length": 1.25,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscRightArm": {
+					"rotation": {
+						"0.0": {
+							"vector": [-65.59416, -25.424, -2.39857]
+						},
+						"1.25": {
+							"vector": [-63.54603, -50.20059, -17.7866]
+						}
+					}
+				},
+				"MiscLeftArm": {
+					"rotation": {
+						"vector": [-53.4719, 38.80131, 7.55941]
+					},
+					"position": {
+						"vector": [0, -0.25, 0]
+					}
+				}
+			},
+			"loop": "hold_on_last_frame"
+		},
+		"animation.orc.spear_mirror": {
+			"animation_length": 1,
+			"override_previous_animation": true,
+			"bones": {
+				"MiscLeftArm": {
+					"rotation": {
+						"vector": [-180, 0, 0]
+					}
+				}
+			},
+			"loop": "hold_on_last_frame"
+		},
+		"animation.orc.jump": {
+			"animation_length": 0.25,
+			"loop": "hold_on_last_frame",
+			"bones": {
+				"RightArm": {
+					"rotation": [-28, 0, -18]
+				},
+				"LeftArm": {
+					"rotation": [16, 0, 18]
+				},
+				"RightLeg": {
+					"rotation": [-37, 0, 0]
+				},
+				"LeftLeg": {
+					"rotation": [25, 0, 0]
+				}
+			}
+		},
+		"animation.orc.fall": {
+			"animation_length": 0.25,
+			"loop": "hold_on_last_frame",
+			"bones": {
+				"RightArm": {
+					"rotation": [8, 0, -46]
+				},
+				"LeftArm": {
+					"rotation": [8, 0, 46]
+				},
+				"RightLeg": {
+					"rotation": [18, 0, 0]
+				},
+				"LeftLeg": {
+					"rotation": [-16, 0, 0]
+				}
+			}
+		},
+		"animation.orc.glide": {
+			"animation_length": 0.25,
+			"loop": "hold_on_last_frame",
+			"bones": {
+				"RightArm": {
+					"rotation": [10, 0, -18]
+				},
+				"LeftArm": {
+					"rotation": [10, 0, 18]
+				},
+				"RightLeg": {
+					"rotation": [4, 0, 0]
+				},
+				"LeftLeg": {
+					"rotation": [4, 0, 0]
+				}
+			}
+		},
+		"animation.orc.climb": {
+			"animation_length": 1,
+			"loop": true,
+			"bones": {
+				"RightArm": {
+					"rotation": {
+						"0.0": [-152, 0, 0],
+						"0.5": [-70, 0, 0],
+						"1.0": [-152, 0, 0]
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": [-70, 0, 0],
+						"0.5": [-152, 0, 0],
+						"1.0": [-70, 0, 0]
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"0.0": [-12, 0, 0],
+						"0.5": [-56, 0, 0],
+						"1.0": [-12, 0, 0]
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"0.0": [-56, 0, 0],
+						"0.5": [-12, 0, 0],
+						"1.0": [-56, 0, 0]
+					}
+				}
+			}
+		},
+		"animation.orc.prone": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"All": {
+					"rotation": {
+						"vector": [90, 0, 0]
+					},
+					"position": [0, -25, -10]
+				},
+				"RightArm": {
+					"rotation": [-165, 0, 13]
+				},
+				"RightLeg": {
+					"rotation": [-3, 0, -6]
+				},
+				"LeftArm": {
+					"rotation": [-165, 0, -13]
+				},
+				"LeftLeg": {
+					"rotation": [-3, 0, 6]
+				}
+			}
+		},
+		"animation.orc.crawl": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"All": {
+					"rotation": {
+						"vector": [90, 0, 0]
+					},
+					"position": [0, -25, -10]
+				},
+				"RightArm": {
+					"rotation": {
+						"0.0": [-175, 0, 14],
+						"0.5": [-149, 0, 14],
+						"1.0": [-175, 0, 14]
+					}
+				},
+				"RightLeg": {
+					"rotation": {
+						"0.0": [0, 0, -8],
+						"0.5": [-8, 0, -8],
+						"1.0": [0, 0, -8]
+					}
+				},
+				"LeftArm": {
+					"rotation": {
+						"0.0": [-149, 0, -14],
+						"0.5": [-175, 0, -14],
+						"1.0": [-149, 0, -14]
+					}
+				},
+				"LeftLeg": {
+					"rotation": {
+						"0.0": [-8, 0, 8],
+						"0.5": [0, 0, 8],
+						"1.0": [-8, 0, 8]
+					}
+				}
+			}
+		},
+		"animation.orc.climb_idle": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"RightArm": {
+					"rotation": [-136, 0, 0]
+				},
+				"RightLeg": {
+					"rotation": [-12, 0, 0]
+				},
+				"LeftArm": {
+					"rotation": [-95, 0, 0]
+				},
+				"LeftLeg": {
+					"rotation": [-28, 0, 0]
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

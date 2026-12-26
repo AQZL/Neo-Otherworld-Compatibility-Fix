@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "justenoughbreeding"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tensura"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "tensura",
+  "input_entity": "tensura:army_wasp",
+  "inputs": [
+    {
+      "tag": "minecraft:flowers"
+    }
+  ],
+  "tamed": true
+}

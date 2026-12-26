@@ -1,0 +1,23 @@
+{
+  "parent": "tensura:elementalist",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "tensura:labyrinth_praying_path"
+    },
+    "title": {
+      "translate": "advancements.tensura_tno.six_greater_spirits.title"
+    },
+    "description": {
+      "translate": "advancements.tensura_tno.six_greater_spirits.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "sends_telemetry_event": false
+}

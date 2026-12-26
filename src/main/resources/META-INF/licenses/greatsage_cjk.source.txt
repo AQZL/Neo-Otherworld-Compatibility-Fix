@@ -1,0 +1,90 @@
+{
+  "family": "TNO Sage Serif",
+  "style": "Regular",
+  "source_family": "Noto Serif SC",
+  "source_version": "2.003",
+  "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
+  "source_sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
+  "source_bytes": 25125512,
+  "license": "SIL Open Font License 1.1",
+  "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/OFL.txt",
+  "license_sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+  "copyright": [
+    "Copyright 2012 Google Inc. All Rights Reserved. (upstream OFL file)",
+    "(c) 2017-2024 Adobe (http://www.adobe.com/). (font name table, preserved)"
+  ],
+  "modifications": [
+    "Instantiate complete font at wght=400",
+    "Rename family to TNO Sage Serif"
+  ],
+  "subset": false,
+  "glyphs": 31058,
+  "unicode_codepoints": 30928,
+  "primary_font": "Great Sage 0.0.7.1 Shippori Mincho Regular",
+  "primary_sha256": "fdba520e2ac246b7c22fded6fe52398bd71ef7cdb8fbd889f6e06e72b102e492",
+  "text_inputs": [
+    {
+      "path": "build/references/greatsage-0.0.7.1/voice_sigils.zh_cn.json",
+      "sha256": "8c89a69c22e42ac6789da84e7309354728e13587b2eb505f9299af788d392852"
+    },
+    {
+      "path": "resourcepacks/greatsage-zh-cn/assets/greatsage/lang/zh_cn.json",
+      "sha256": "bed02362a0a6abee03648e2886633477771991a300bf69b16c4a46ae273f932d"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/compat/greatsage/scene/beat_index.json",
+      "sha256": "03cb09f3ef64ec0acb76dc10d509735c1ef5de8d497fb57f1a8f97e75b1d0c1d"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/compat/greatsage/scene/decoration_index.json",
+      "sha256": "52855e859af626157a0630b2c256e9c2bd56297fea980e64867a39d6553af477"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/compat/greatsage/scene/glyph_index.json",
+      "sha256": "b6d4421e107b4cf513e675eb359cd7aa32a95200c528dd7de4649597ad2b315a"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/compat/greatsage/scene/mincho_glyph_fallbacks.json",
+      "sha256": "5d4c041f54daca75485022d72f810af4722009657d336f21bdcb43d37c1e4977"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/compat/greatsage/scene/scene_index.json",
+      "sha256": "1960aa9827dac864851b2e0a000d3be7d3133d581c5c9cc4ea79ca19c94a68d4"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/compat/greatsage/scene/voice/zh_cn.json",
+      "sha256": "95a6fcb82d8242e4f5584489d3c9f06ef35e08be91ccee3fac9a34e0517aa534"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/lang/en_us.json",
+      "sha256": "1cef959df678b08a84e2b3eea856d8e396ddee863149e9f04def8f24801ecaef"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/lang/vi_vn.json",
+      "sha256": "74049decd2c9cd695a95ec89579c92c732a8ff1f210c414cc5f4d28c54b37808"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/lang/zh_cn.json",
+      "sha256": "bc725de88f6d96603e3e0cbe6959da20416c447259970d4121a71a9fb1da2ea5"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/lang/zh_hk.json",
+      "sha256": "50eaba48a5c028a82c8a2e17e0561260da5fe5154000792b55cc36848d536453"
+    },
+    {
+      "path": "src/main/resources/assets/tensura_tno/lang/zh_tw.json",
+      "sha256": "48588e35a77bb0e59579862fa1d6370237dd2f88526d5ace64589e0657308cdc"
+    }
+  ],
+  "text_codepoints": 2305,
+  "unsupported_non_han": [
+    "U+AD6D",
+    "U+C5B4",
+    "U+D55C"
+  ],
+  "coverage_limit": "Complete upstream Noto Serif SC 2.003 coverage; text inputs are an audit snapshot, not a glyph filter. Characters absent from both fonts still use the default fallback.",
+  "generator": "fonttools==4.67.0",
+  "generation_command": "python scripts/build_greatsage_cjk_font.py --source build/references/greatsage-0.0.7.1/fonts/NotoSerifSC-variable.ttf --license build/references/greatsage-0.0.7.1/fonts/OFL.txt --mincho <GreatSage-0.0.7.1-assets/greatsage/font/mincho.ttf> --names build/references/greatsage-0.0.7.1/voice_sigils.zh_cn.json",
+  "output_sha256": "ef12fa929d3ff5be8cd89d6f3eaf129e778ff6a9c8e4a46902061e92c029906c",
+  "output_bytes": 14854716
+}

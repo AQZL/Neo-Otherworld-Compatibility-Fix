@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "tensura_tno:greatsage_cjk.ttf",
+      "shift": [0, 0],
+      "size": 24,
+      "oversample": 4
+    }
+  ]
+}

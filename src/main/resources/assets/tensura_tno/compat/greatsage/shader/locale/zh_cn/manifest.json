@@ -1,0 +1,4375 @@
+{
+  "schema_version": 1,
+  "locale": "zh_cn",
+  "greatsage_version": "0.0.7.1",
+  "font": {
+    "filename": "simsun.ttc",
+    "family": [
+      "SimSun",
+      "Regular"
+    ],
+    "collection_index": 0,
+    "sha256": "1526ac24375f51f6eb73bc2d3f8072dbe4a80a3a65217677c9d9a84f67dab2ab",
+    "baseline_pixels": 75.125
+  },
+  "protocol": {
+    "atlas_cols": 16,
+    "cell": 104,
+    "em": 64,
+    "spread": 8,
+    "supersample": 4,
+    "red": "signed distance, positive inside, boundary 0.5",
+    "green_glow_sigma": 1.5,
+    "blue_glow_sigma": 4.5
+  },
+  "atlases": {
+    "ceremony": {
+      "source": "localization/greatsage/shaders/zh_cn/ceremony.json",
+      "source_sha256": "046a3c6a4b1a8e329048d1533189089776fdcd2ed757342eb962f3d585da5c6f",
+      "symbol_count": 73,
+      "char_entry_count": 434,
+      "glyph_count": 161,
+      "symbols": {
+        "T_KOKU": {
+          "text": "告",
+          "offset": 0,
+          "count": 1,
+          "width": 1.0,
+          "glyph_indices": [
+            0
+          ]
+        },
+        "T_KOTAIMEI": {
+          "text": "个体名",
+          "offset": 1,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            1,
+            2,
+            3
+          ]
+        },
+        "T_SEKAI": {
+          "text": "世界之声",
+          "offset": 4,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "T_HF_JOUKEN": {
+          "text": "条件已满足",
+          "offset": 8,
+          "count": 5,
+          "width": 5.0,
+          "glyph_indices": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "T_HF_TAMASHII": {
+          "text": "已确认进化所需的人类灵魂",
+          "offset": 13,
+          "count": 12,
+          "width": 12.0,
+          "glyph_indices": [
+            10,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "T_HF_KITEI": {
+          "text": "所需条件已满足",
+          "offset": 25,
+          "count": 7,
+          "width": 7.0,
+          "glyph_indices": [
+            17,
+            18,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "T_HF_SLEEP": {
+          "text": "切换至低活动模式",
+          "offset": 32,
+          "count": 8,
+          "width": 8.0,
+          "glyph_indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "T_SHUUKAKUSAI": {
+          "text": "收获祭",
+          "offset": 40,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            32,
+            33,
+            34
+          ]
+        },
+        "T_HF_TITLE": {
+          "text": "进化为魔王",
+          "offset": 43,
+          "count": 5,
+          "width": 5.0,
+          "glyph_indices": [
+            15,
+            16,
+            35,
+            36,
+            37
+          ]
+        },
+        "T_HF_KAISHI": {
+          "text": "现在开始收获祭",
+          "offset": 48,
+          "count": 7,
+          "width": 7.0,
+          "glyph_indices": [
+            38,
+            39,
+            40,
+            41,
+            32,
+            33,
+            34
+          ]
+        },
+        "T_HF_KATE": {
+          "text": "以灵魂为代价执行存在进化",
+          "offset": 55,
+          "count": 12,
+          "width": 12.0,
+          "glyph_indices": [
+            42,
+            22,
+            23,
+            35,
+            43,
+            44,
+            45,
+            46,
+            47,
+            39,
+            15,
+            16
+          ]
+        },
+        "T_HF_ISHIKI": {
+          "text": "确认将暂时失去意识",
+          "offset": 67,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            13,
+            14,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        },
+        "T_HF_ANZEN": {
+          "text": "建议转移至安全地点",
+          "offset": 76,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            55,
+            56,
+            57,
+            58,
+            26,
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        "T_EN_HARVEST": {
+          "text": "收获祭",
+          "offset": 85,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            32,
+            33,
+            34
+          ]
+        },
+        "T_AW_KANRYOU": {
+          "text": "收获祭完成",
+          "offset": 88,
+          "count": 5,
+          "width": 5.0,
+          "glyph_indices": [
+            32,
+            33,
+            34,
+            63,
+            64
+          ]
+        },
+        "T_MAOU": {
+          "text": "真正魔王",
+          "offset": 93,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            65,
+            66,
+            36,
+            37
+          ]
+        },
+        "T_KAKUSEI": {
+          "text": "觉醒",
+          "offset": 97,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            67,
+            68
+          ]
+        },
+        "T_AW_JOUSHOU": {
+          "text": "确认全部能力值提升及从属进化",
+          "offset": 99,
+          "count": 14,
+          "width": 14.0,
+          "glyph_indices": [
+            13,
+            14,
+            60,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            15,
+            16
+          ]
+        },
+        "T_AW_HOUKOKU": {
+          "text": "接下来报告已获得的技能",
+          "offset": 113,
+          "count": 11,
+          "width": 11.0,
+          "glyph_indices": [
+            78,
+            79,
+            80,
+            81,
+            0,
+            10,
+            33,
+            82,
+            19,
+            83,
+            70
+          ]
+        },
+        "T_EN_TRUE_DEMON_LORD": {
+          "text": "真正魔王",
+          "offset": 124,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            65,
+            66,
+            36,
+            37
+          ]
+        },
+        "T_AW_SAIKOUCHIKU": {
+          "text": "开始重构灵魂",
+          "offset": 128,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            40,
+            41,
+            84,
+            85,
+            22,
+            23
+          ]
+        },
+        "T_AW_SONZAICHI": {
+          "text": "存在值",
+          "offset": 134,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            47,
+            39,
+            72
+          ]
+        },
+        "T_AW_JOUSHOUCHUU": {
+          "text": "存在值提升中",
+          "offset": 137,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            47,
+            39,
+            72,
+            73,
+            74,
+            86
+          ]
+        },
+        "T_AW_TOPPA": {
+          "text": "突破测定上限",
+          "offset": 143,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ]
+        },
+        "T_EN_LIMIT": {
+          "text": "突破上限",
+          "offset": 149,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            87,
+            88,
+            91,
+            92
+          ]
+        },
+        "T_AW_ZENNOURYOKU": {
+          "text": "确认全部能力值提升",
+          "offset": 153,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            13,
+            14,
+            60,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ]
+        },
+        "T_AW_TSUUTATSU": {
+          "text": "世界之声通告",
+          "offset": 162,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            4,
+            5,
+            6,
+            7,
+            93,
+            0
+          ]
+        },
+        "T_AW_TANJOU": {
+          "text": "确认新任魔王诞生",
+          "offset": 168,
+          "count": 8,
+          "width": 8.0,
+          "glyph_indices": [
+            13,
+            14,
+            94,
+            95,
+            36,
+            37,
+            96,
+            97
+          ]
+        },
+        "T_AW_GIFT": {
+          "text": "开始向同一系谱的魔物赐予祝福",
+          "offset": 176,
+          "count": 14,
+          "width": 14.0,
+          "glyph_indices": [
+            40,
+            41,
+            98,
+            99,
+            100,
+            101,
+            102,
+            19,
+            36,
+            103,
+            104,
+            105,
+            106,
+            107
+          ]
+        },
+        "T_AW_HAIKA": {
+          "text": "确认从属个体进化",
+          "offset": 190,
+          "count": 8,
+          "width": 8.0,
+          "glyph_indices": [
+            13,
+            14,
+            76,
+            77,
+            1,
+            2,
+            15,
+            16
+          ]
+        },
+        "T_MA": {
+          "text": "魔",
+          "offset": 198,
+          "count": 1,
+          "width": 1.0,
+          "glyph_indices": [
+            36
+          ]
+        },
+        "T_DIGITS": {
+          "text": "0123456789",
+          "offset": 199,
+          "count": 10,
+          "width": 5.0,
+          "glyph_indices": [
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117
+          ]
+        },
+        "T_FUSION_TITLE": {
+          "text": "技能融合",
+          "offset": 209,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            83,
+            70,
+            118,
+            119
+          ]
+        },
+        "T_EN_FUSION": {
+          "text": "技能融合",
+          "offset": 213,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            83,
+            70,
+            118,
+            119
+          ]
+        },
+        "T_EN_ULTIMATE": {
+          "text": "究极技能",
+          "offset": 217,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            120,
+            121,
+            83,
+            70
+          ]
+        },
+        "T_EN_UNIQUE": {
+          "text": "独有技能",
+          "offset": 221,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            122,
+            123,
+            83,
+            70
+          ]
+        },
+        "T_MAOUSHU": {
+          "text": "魔王种",
+          "offset": 225,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            36,
+            37,
+            124
+          ]
+        },
+        "T_SEED_KAKUTOKU": {
+          "text": "确认获得魔王种",
+          "offset": 228,
+          "count": 7,
+          "width": 7.0,
+          "glyph_indices": [
+            13,
+            14,
+            33,
+            82,
+            36,
+            37,
+            124
+          ]
+        },
+        "T_SEED_KENRI": {
+          "text": "已获得吞噬灵魂的资格",
+          "offset": 235,
+          "count": 10,
+          "width": 10.0,
+          "glyph_indices": [
+            10,
+            33,
+            82,
+            125,
+            126,
+            22,
+            23,
+            19,
+            127,
+            128
+          ]
+        },
+        "T_SEED_K1": {
+          "text": "献上所需数量的灵魂后",
+          "offset": 245,
+          "count": 10,
+          "width": 10.0,
+          "glyph_indices": [
+            129,
+            91,
+            17,
+            18,
+            130,
+            131,
+            19,
+            22,
+            23,
+            132
+          ]
+        },
+        "T_SEED_K2": {
+          "text": "即可觉醒为真正魔王",
+          "offset": 255,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            133,
+            134,
+            67,
+            68,
+            35,
+            65,
+            66,
+            36,
+            37
+          ]
+        },
+        "T_EN_DEMON_LORD_SEED": {
+          "text": "魔王种",
+          "offset": 264,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            36,
+            37,
+            124
+          ]
+        },
+        "T_TAMAGO": {
+          "text": "勇者之卵",
+          "offset": 267,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            135,
+            136,
+            6,
+            137
+          ]
+        },
+        "T_EGG_KAKUTOKU": {
+          "text": "确认获得勇者之卵",
+          "offset": 271,
+          "count": 8,
+          "width": 8.0,
+          "glyph_indices": [
+            13,
+            14,
+            33,
+            82,
+            135,
+            136,
+            6,
+            137
+          ]
+        },
+        "T_EGG_HENSHITSU": {
+          "text": "灵魂容器开始蜕变",
+          "offset": 279,
+          "count": 8,
+          "width": 8.0,
+          "glyph_indices": [
+            22,
+            23,
+            138,
+            139,
+            40,
+            41,
+            140,
+            141
+          ]
+        },
+        "T_EGG_MATSU": {
+          "text": "静候觉醒之时",
+          "offset": 287,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            142,
+            143,
+            67,
+            68,
+            6,
+            50
+          ]
+        },
+        "T_EN_HERO_EGG": {
+          "text": "勇者之卵",
+          "offset": 293,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            135,
+            136,
+            6,
+            137
+          ]
+        },
+        "T_TH_TASSEI": {
+          "text": "确认已满足觉醒条件",
+          "offset": 297,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            13,
+            14,
+            10,
+            11,
+            12,
+            67,
+            68,
+            8,
+            9
+          ]
+        },
+        "T_YUUSHA": {
+          "text": "真正勇者",
+          "offset": 306,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            65,
+            66,
+            135,
+            136
+          ]
+        },
+        "T_TH_SAIKOUCHIKU": {
+          "text": "灵魂容器已重构",
+          "offset": 310,
+          "count": 7,
+          "width": 7.0,
+          "glyph_indices": [
+            22,
+            23,
+            138,
+            139,
+            10,
+            84,
+            85
+          ]
+        },
+        "T_TH_JOUSHOU": {
+          "text": "全部能力值大幅提升",
+          "offset": 317,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            60,
+            69,
+            70,
+            71,
+            72,
+            144,
+            145,
+            73,
+            74
+          ]
+        },
+        "T_EN_TRUE_HERO": {
+          "text": "真正勇者",
+          "offset": 326,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            65,
+            66,
+            135,
+            136
+          ]
+        },
+        "T_SHINKA": {
+          "text": "种族进化",
+          "offset": 330,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            124,
+            146,
+            15,
+            16
+          ]
+        },
+        "T_EV_JOUKEN": {
+          "text": "已满足种族进化条件",
+          "offset": 334,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            10,
+            11,
+            12,
+            124,
+            146,
+            15,
+            16,
+            8,
+            9
+          ]
+        },
+        "T_EV_SEIGAN": {
+          "text": "向世界之声提交申请",
+          "offset": 343,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            98,
+            4,
+            5,
+            6,
+            7,
+            73,
+            147,
+            148,
+            149
+          ]
+        },
+        "T_EV_SHINSEI": {
+          "text": "请求种族进化",
+          "offset": 352,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            149,
+            150,
+            124,
+            146,
+            15,
+            16
+          ]
+        },
+        "T_EV_SHOUNIN": {
+          "text": "确认获准",
+          "offset": 358,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            13,
+            14,
+            33,
+            151
+          ]
+        },
+        "T_EV_SEIKOU": {
+          "text": "进化成功",
+          "offset": 362,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            15,
+            16,
+            64,
+            152
+          ]
+        },
+        "T_EV_SONZAI": {
+          "text": "存在值提升",
+          "offset": 366,
+          "count": 5,
+          "width": 5.0,
+          "glyph_indices": [
+            47,
+            39,
+            72,
+            73,
+            74
+          ]
+        },
+        "T_EV_KOYUU": {
+          "text": "确认固有技能已重构",
+          "offset": 371,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            13,
+            14,
+            153,
+            123,
+            83,
+            70,
+            10,
+            84,
+            85
+          ]
+        },
+        "T_EN_EVOLUTION": {
+          "text": "进化",
+          "offset": 380,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            15,
+            16
+          ]
+        },
+        "T_HOUKOKU": {
+          "text": "已获技能报告",
+          "offset": 382,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            10,
+            33,
+            83,
+            70,
+            81,
+            0
+          ]
+        },
+        "T_TIER_EXTRA": {
+          "text": "额外技能",
+          "offset": 388,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            154,
+            155,
+            83,
+            70
+          ]
+        },
+        "T_TIER_UNIQUE": {
+          "text": "独有技能",
+          "offset": 392,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            122,
+            123,
+            83,
+            70
+          ]
+        },
+        "T_TIER_ULTIMATE": {
+          "text": "究极技能",
+          "offset": 396,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            120,
+            121,
+            83,
+            70
+          ]
+        },
+        "T_TIER_INTRINSIC": {
+          "text": "固有技能",
+          "offset": 400,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            153,
+            123,
+            83,
+            70
+          ]
+        },
+        "T_TIER_COMMON": {
+          "text": "普通技能",
+          "offset": 404,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            156,
+            93,
+            83,
+            70
+          ]
+        },
+        "T_TIER_RESISTANCE": {
+          "text": "抗性",
+          "offset": 408,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            157,
+            158
+          ]
+        },
+        "T_TIER_UNKNOWN": {
+          "text": "技能",
+          "offset": 410,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            83,
+            70
+          ]
+        },
+        "T_EN_NAMING": {
+          "text": "赐名",
+          "offset": 412,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            104,
+            3
+          ]
+        },
+        "T_NM_SEIKOU": {
+          "text": "赐名成功",
+          "offset": 414,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            104,
+            3,
+            64,
+            152
+          ]
+        },
+        "T_NM_SAZUKARU": {
+          "text": "已获赐个体名",
+          "offset": 418,
+          "count": 6,
+          "width": 6.0,
+          "glyph_indices": [
+            10,
+            33,
+            104,
+            1,
+            2,
+            3
+          ]
+        },
+        "T_NM_SHINKA": {
+          "text": "确认个体因赐名而进化",
+          "offset": 424,
+          "count": 10,
+          "width": 10.0,
+          "glyph_indices": [
+            13,
+            14,
+            1,
+            2,
+            159,
+            104,
+            3,
+            160,
+            15,
+            16
+          ]
+        }
+      },
+      "glyphs": [
+        {
+          "index": 0,
+          "character": "告",
+          "codepoint": "U+544A",
+          "font_glyph_id": 2682,
+          "advance_em": 1.0,
+          "outline_pixels": 629,
+          "ink_bbox": [
+            25,
+            23,
+            79,
+            82
+          ]
+        },
+        {
+          "index": 1,
+          "character": "个",
+          "codepoint": "U+4E2A",
+          "font_glyph_id": 1114,
+          "advance_em": 1.0,
+          "outline_pixels": 402,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 2,
+          "character": "体",
+          "codepoint": "U+4F53",
+          "font_glyph_id": 1411,
+          "advance_em": 1.0,
+          "outline_pixels": 740,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 3,
+          "character": "名",
+          "codepoint": "U+540D",
+          "font_glyph_id": 2621,
+          "advance_em": 1.0,
+          "outline_pixels": 590,
+          "ink_bbox": [
+            23,
+            23,
+            75,
+            80
+          ]
+        },
+        {
+          "index": 4,
+          "character": "世",
+          "codepoint": "U+4E16",
+          "font_glyph_id": 1094,
+          "advance_em": 1.0,
+          "outline_pixels": 780,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 5,
+          "character": "界",
+          "codepoint": "U+754C",
+          "font_glyph_id": 11132,
+          "advance_em": 1.0,
+          "outline_pixels": 708,
+          "ink_bbox": [
+            24,
+            25,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 6,
+          "character": "之",
+          "codepoint": "U+4E4B",
+          "font_glyph_id": 1147,
+          "advance_em": 1.0,
+          "outline_pixels": 476,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 7,
+          "character": "声",
+          "codepoint": "U+58F0",
+          "font_glyph_id": 3872,
+          "advance_em": 1.0,
+          "outline_pixels": 544,
+          "ink_bbox": [
+            24,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 8,
+          "character": "条",
+          "codepoint": "U+6761",
+          "font_glyph_id": 7569,
+          "advance_em": 1.0,
+          "outline_pixels": 738,
+          "ink_bbox": [
+            24,
+            22,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 9,
+          "character": "件",
+          "codepoint": "U+4EF6",
+          "font_glyph_id": 1318,
+          "advance_em": 1.0,
+          "outline_pixels": 653,
+          "ink_bbox": [
+            22,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 10,
+          "character": "已",
+          "codepoint": "U+5DF2",
+          "font_glyph_id": 5154,
+          "advance_em": 1.0,
+          "outline_pixels": 573,
+          "ink_bbox": [
+            30,
+            26,
+            79,
+            77
+          ]
+        },
+        {
+          "index": 11,
+          "character": "满",
+          "codepoint": "U+6EE1",
+          "font_glyph_id": 9489,
+          "advance_em": 1.0,
+          "outline_pixels": 940,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 12,
+          "character": "足",
+          "codepoint": "U+8DB3",
+          "font_glyph_id": 17379,
+          "advance_em": 1.0,
+          "outline_pixels": 699,
+          "ink_bbox": [
+            24,
+            24,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 13,
+          "character": "确",
+          "codepoint": "U+786E",
+          "font_glyph_id": 11934,
+          "advance_em": 1.0,
+          "outline_pixels": 996,
+          "ink_bbox": [
+            23,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 14,
+          "character": "认",
+          "codepoint": "U+8BA4",
+          "font_glyph_id": 16852,
+          "advance_em": 1.0,
+          "outline_pixels": 555,
+          "ink_bbox": [
+            23,
+            25,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 15,
+          "character": "进",
+          "codepoint": "U+8FDB",
+          "font_glyph_id": 17931,
+          "advance_em": 1.0,
+          "outline_pixels": 811,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 16,
+          "character": "化",
+          "codepoint": "U+5316",
+          "font_glyph_id": 2374,
+          "advance_em": 1.0,
+          "outline_pixels": 693,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 17,
+          "character": "所",
+          "codepoint": "U+6240",
+          "font_glyph_id": 6256,
+          "advance_em": 1.0,
+          "outline_pixels": 761,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 18,
+          "character": "需",
+          "codepoint": "U+9700",
+          "font_glyph_id": 19760,
+          "advance_em": 1.0,
+          "outline_pixels": 805,
+          "ink_bbox": [
+            26,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 19,
+          "character": "的",
+          "codepoint": "U+7684",
+          "font_glyph_id": 11444,
+          "advance_em": 1.0,
+          "outline_pixels": 783,
+          "ink_bbox": [
+            28,
+            23,
+            79,
+            80
+          ]
+        },
+        {
+          "index": 20,
+          "character": "人",
+          "codepoint": "U+4EBA",
+          "font_glyph_id": 1258,
+          "advance_em": 1.0,
+          "outline_pixels": 428,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 21,
+          "character": "类",
+          "codepoint": "U+7C7B",
+          "font_glyph_id": 12971,
+          "advance_em": 1.0,
+          "outline_pixels": 761,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 22,
+          "character": "灵",
+          "codepoint": "U+7075",
+          "font_glyph_id": 9893,
+          "advance_em": 1.0,
+          "outline_pixels": 662,
+          "ink_bbox": [
+            24,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 23,
+          "character": "魂",
+          "codepoint": "U+9B42",
+          "font_glyph_id": 20850,
+          "advance_em": 1.0,
+          "outline_pixels": 875,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 24,
+          "character": "切",
+          "codepoint": "U+5207",
+          "font_glyph_id": 2103,
+          "advance_em": 1.0,
+          "outline_pixels": 712,
+          "ink_bbox": [
+            23,
+            24,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 25,
+          "character": "换",
+          "codepoint": "U+6362",
+          "font_glyph_id": 6546,
+          "advance_em": 1.0,
+          "outline_pixels": 798,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 26,
+          "character": "至",
+          "codepoint": "U+81F3",
+          "font_glyph_id": 14371,
+          "advance_em": 1.0,
+          "outline_pixels": 606,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            77
+          ]
+        },
+        {
+          "index": 27,
+          "character": "低",
+          "codepoint": "U+4F4E",
+          "font_glyph_id": 1406,
+          "advance_em": 1.0,
+          "outline_pixels": 759,
+          "ink_bbox": [
+            22,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 28,
+          "character": "活",
+          "codepoint": "U+6D3B",
+          "font_glyph_id": 9067,
+          "advance_em": 1.0,
+          "outline_pixels": 700,
+          "ink_bbox": [
+            24,
+            25,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 29,
+          "character": "动",
+          "codepoint": "U+52A8",
+          "font_glyph_id": 2264,
+          "advance_em": 1.0,
+          "outline_pixels": 680,
+          "ink_bbox": [
+            24,
+            24,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 30,
+          "character": "模",
+          "codepoint": "U+6A21",
+          "font_glyph_id": 8273,
+          "advance_em": 1.0,
+          "outline_pixels": 951,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 31,
+          "character": "式",
+          "codepoint": "U+5F0F",
+          "font_glyph_id": 5439,
+          "advance_em": 1.0,
+          "outline_pixels": 665,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 32,
+          "character": "收",
+          "codepoint": "U+6536",
+          "font_glyph_id": 7014,
+          "advance_em": 1.0,
+          "outline_pixels": 782,
+          "ink_bbox": [
+            25,
+            22,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 33,
+          "character": "获",
+          "codepoint": "U+83B7",
+          "font_glyph_id": 14823,
+          "advance_em": 1.0,
+          "outline_pixels": 814,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 34,
+          "character": "祭",
+          "codepoint": "U+796D",
+          "font_glyph_id": 12189,
+          "advance_em": 1.0,
+          "outline_pixels": 777,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 35,
+          "character": "为",
+          "codepoint": "U+4E3A",
+          "font_glyph_id": 1130,
+          "advance_em": 1.0,
+          "outline_pixels": 640,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 36,
+          "character": "魔",
+          "codepoint": "U+9B54",
+          "font_glyph_id": 20868,
+          "advance_em": 1.0,
+          "outline_pixels": 1060,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 37,
+          "character": "王",
+          "codepoint": "U+738B",
+          "font_glyph_id": 10683,
+          "advance_em": 1.0,
+          "outline_pixels": 486,
+          "ink_bbox": [
+            24,
+            28,
+            80,
+            77
+          ]
+        },
+        {
+          "index": 38,
+          "character": "现",
+          "codepoint": "U+73B0",
+          "font_glyph_id": 10720,
+          "advance_em": 1.0,
+          "outline_pixels": 893,
+          "ink_bbox": [
+            23,
+            25,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 39,
+          "character": "在",
+          "codepoint": "U+5728",
+          "font_glyph_id": 3416,
+          "advance_em": 1.0,
+          "outline_pixels": 599,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 40,
+          "character": "开",
+          "codepoint": "U+5F00",
+          "font_glyph_id": 5424,
+          "advance_em": 1.0,
+          "outline_pixels": 568,
+          "ink_bbox": [
+            23,
+            25,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 41,
+          "character": "始",
+          "codepoint": "U+59CB",
+          "font_glyph_id": 4091,
+          "advance_em": 1.0,
+          "outline_pixels": 847,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 42,
+          "character": "以",
+          "codepoint": "U+4EE5",
+          "font_glyph_id": 1301,
+          "advance_em": 1.0,
+          "outline_pixels": 596,
+          "ink_bbox": [
+            30,
+            24,
+            78,
+            80
+          ]
+        },
+        {
+          "index": 43,
+          "character": "代",
+          "codepoint": "U+4EE3",
+          "font_glyph_id": 1299,
+          "advance_em": 1.0,
+          "outline_pixels": 663,
+          "ink_bbox": [
+            22,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 44,
+          "character": "价",
+          "codepoint": "U+4EF7",
+          "font_glyph_id": 1319,
+          "advance_em": 1.0,
+          "outline_pixels": 695,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            82
+          ]
+        },
+        {
+          "index": 45,
+          "character": "执",
+          "codepoint": "U+6267",
+          "font_glyph_id": 6295,
+          "advance_em": 1.0,
+          "outline_pixels": 770,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 46,
+          "character": "行",
+          "codepoint": "U+884C",
+          "font_glyph_id": 15996,
+          "advance_em": 1.0,
+          "outline_pixels": 539,
+          "ink_bbox": [
+            24,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 47,
+          "character": "存",
+          "codepoint": "U+5B58",
+          "font_glyph_id": 4488,
+          "advance_em": 1.0,
+          "outline_pixels": 670,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 48,
+          "character": "将",
+          "codepoint": "U+5C06",
+          "font_glyph_id": 4662,
+          "advance_em": 1.0,
+          "outline_pixels": 810,
+          "ink_bbox": [
+            22,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 49,
+          "character": "暂",
+          "codepoint": "U+6682",
+          "font_glyph_id": 7346,
+          "advance_em": 1.0,
+          "outline_pixels": 867,
+          "ink_bbox": [
+            25,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 50,
+          "character": "时",
+          "codepoint": "U+65F6",
+          "font_glyph_id": 7206,
+          "advance_em": 1.0,
+          "outline_pixels": 717,
+          "ink_bbox": [
+            26,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 51,
+          "character": "失",
+          "codepoint": "U+5931",
+          "font_glyph_id": 3937,
+          "advance_em": 1.0,
+          "outline_pixels": 548,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 52,
+          "character": "去",
+          "codepoint": "U+53BB",
+          "font_glyph_id": 2539,
+          "advance_em": 1.0,
+          "outline_pixels": 549,
+          "ink_bbox": [
+            24,
+            23,
+            79,
+            80
+          ]
+        },
+        {
+          "index": 53,
+          "character": "意",
+          "codepoint": "U+610F",
+          "font_glyph_id": 5951,
+          "advance_em": 1.0,
+          "outline_pixels": 781,
+          "ink_bbox": [
+            25,
+            23,
+            79,
+            79
+          ]
+        },
+        {
+          "index": 54,
+          "character": "识",
+          "codepoint": "U+8BC6",
+          "font_glyph_id": 16886,
+          "advance_em": 1.0,
+          "outline_pixels": 603,
+          "ink_bbox": [
+            24,
+            25,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 55,
+          "character": "建",
+          "codepoint": "U+5EFA",
+          "font_glyph_id": 5418,
+          "advance_em": 1.0,
+          "outline_pixels": 896,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 56,
+          "character": "议",
+          "codepoint": "U+8BAE",
+          "font_glyph_id": 16862,
+          "advance_em": 1.0,
+          "outline_pixels": 632,
+          "ink_bbox": [
+            24,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 57,
+          "character": "转",
+          "codepoint": "U+8F6C",
+          "font_glyph_id": 17820,
+          "advance_em": 1.0,
+          "outline_pixels": 752,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 58,
+          "character": "移",
+          "codepoint": "U+79FB",
+          "font_glyph_id": 12331,
+          "advance_em": 1.0,
+          "outline_pixels": 818,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 59,
+          "character": "安",
+          "codepoint": "U+5B89",
+          "font_glyph_id": 4537,
+          "advance_em": 1.0,
+          "outline_pixels": 597,
+          "ink_bbox": [
+            24,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 60,
+          "character": "全",
+          "codepoint": "U+5168",
+          "font_glyph_id": 1944,
+          "advance_em": 1.0,
+          "outline_pixels": 582,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 61,
+          "character": "地",
+          "codepoint": "U+5730",
+          "font_glyph_id": 3424,
+          "advance_em": 1.0,
+          "outline_pixels": 812,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            78
+          ]
+        },
+        {
+          "index": 62,
+          "character": "点",
+          "codepoint": "U+70B9",
+          "font_glyph_id": 9961,
+          "advance_em": 1.0,
+          "outline_pixels": 552,
+          "ink_bbox": [
+            26,
+            23,
+            78,
+            80
+          ]
+        },
+        {
+          "index": 63,
+          "character": "完",
+          "codepoint": "U+5B8C",
+          "font_glyph_id": 4540,
+          "advance_em": 1.0,
+          "outline_pixels": 600,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 64,
+          "character": "成",
+          "codepoint": "U+6210",
+          "font_glyph_id": 6208,
+          "advance_em": 1.0,
+          "outline_pixels": 829,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 65,
+          "character": "真",
+          "codepoint": "U+771F",
+          "font_glyph_id": 11599,
+          "advance_em": 1.0,
+          "outline_pixels": 770,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 66,
+          "character": "正",
+          "codepoint": "U+6B63",
+          "font_glyph_id": 8595,
+          "advance_em": 1.0,
+          "outline_pixels": 533,
+          "ink_bbox": [
+            24,
+            25,
+            80,
+            77
+          ]
+        },
+        {
+          "index": 67,
+          "character": "觉",
+          "codepoint": "U+89C9",
+          "font_glyph_id": 16377,
+          "advance_em": 1.0,
+          "outline_pixels": 717,
+          "ink_bbox": [
+            24,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 68,
+          "character": "醒",
+          "codepoint": "U+9192",
+          "font_glyph_id": 18370,
+          "advance_em": 1.0,
+          "outline_pixels": 1066,
+          "ink_bbox": [
+            24,
+            25,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 69,
+          "character": "部",
+          "codepoint": "U+90E8",
+          "font_glyph_id": 18200,
+          "advance_em": 1.0,
+          "outline_pixels": 858,
+          "ink_bbox": [
+            24,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 70,
+          "character": "能",
+          "codepoint": "U+80FD",
+          "font_glyph_id": 14125,
+          "advance_em": 1.0,
+          "outline_pixels": 930,
+          "ink_bbox": [
+            25,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 71,
+          "character": "力",
+          "codepoint": "U+529B",
+          "font_glyph_id": 2251,
+          "advance_em": 1.0,
+          "outline_pixels": 468,
+          "ink_bbox": [
+            24,
+            23,
+            78,
+            81
+          ]
+        },
+        {
+          "index": 72,
+          "character": "值",
+          "codepoint": "U+503C",
+          "font_glyph_id": 1644,
+          "advance_em": 1.0,
+          "outline_pixels": 878,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 73,
+          "character": "提",
+          "codepoint": "U+63D0",
+          "font_glyph_id": 6656,
+          "advance_em": 1.0,
+          "outline_pixels": 916,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 74,
+          "character": "升",
+          "codepoint": "U+5347",
+          "font_glyph_id": 2423,
+          "advance_em": 1.0,
+          "outline_pixels": 495,
+          "ink_bbox": [
+            24,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 75,
+          "character": "及",
+          "codepoint": "U+53CA",
+          "font_glyph_id": 2554,
+          "advance_em": 1.0,
+          "outline_pixels": 631,
+          "ink_bbox": [
+            23,
+            26,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 76,
+          "character": "从",
+          "codepoint": "U+4ECE",
+          "font_glyph_id": 1278,
+          "advance_em": 1.0,
+          "outline_pixels": 588,
+          "ink_bbox": [
+            24,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 77,
+          "character": "属",
+          "codepoint": "U+5C5E",
+          "font_glyph_id": 4750,
+          "advance_em": 1.0,
+          "outline_pixels": 966,
+          "ink_bbox": [
+            23,
+            24,
+            78,
+            81
+          ]
+        },
+        {
+          "index": 78,
+          "character": "接",
+          "codepoint": "U+63A5",
+          "font_glyph_id": 6613,
+          "advance_em": 1.0,
+          "outline_pixels": 892,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 79,
+          "character": "下",
+          "codepoint": "U+4E0B",
+          "font_glyph_id": 1083,
+          "advance_em": 1.0,
+          "outline_pixels": 400,
+          "ink_bbox": [
+            25,
+            26,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 80,
+          "character": "来",
+          "codepoint": "U+6765",
+          "font_glyph_id": 7573,
+          "advance_em": 1.0,
+          "outline_pixels": 672,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 81,
+          "character": "报",
+          "codepoint": "U+62A5",
+          "font_glyph_id": 6357,
+          "advance_em": 1.0,
+          "outline_pixels": 891,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 82,
+          "character": "得",
+          "codepoint": "U+5F97",
+          "font_glyph_id": 5575,
+          "advance_em": 1.0,
+          "outline_pixels": 831,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 83,
+          "character": "技",
+          "codepoint": "U+6280",
+          "font_glyph_id": 6320,
+          "advance_em": 1.0,
+          "outline_pixels": 814,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 84,
+          "character": "重",
+          "codepoint": "U+91CD",
+          "font_glyph_id": 18429,
+          "advance_em": 1.0,
+          "outline_pixels": 793,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            78
+          ]
+        },
+        {
+          "index": 85,
+          "character": "构",
+          "codepoint": "U+6784",
+          "font_glyph_id": 7604,
+          "advance_em": 1.0,
+          "outline_pixels": 791,
+          "ink_bbox": [
+            24,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 86,
+          "character": "中",
+          "codepoint": "U+4E2D",
+          "font_glyph_id": 1117,
+          "advance_em": 1.0,
+          "outline_pixels": 549,
+          "ink_bbox": [
+            29,
+            23,
+            77,
+            81
+          ]
+        },
+        {
+          "index": 87,
+          "character": "突",
+          "codepoint": "U+7A81",
+          "font_glyph_id": 12465,
+          "advance_em": 1.0,
+          "outline_pixels": 695,
+          "ink_bbox": [
+            25,
+            24,
+            79,
+            80
+          ]
+        },
+        {
+          "index": 88,
+          "character": "破",
+          "codepoint": "U+7834",
+          "font_glyph_id": 11876,
+          "advance_em": 1.0,
+          "outline_pixels": 882,
+          "ink_bbox": [
+            22,
+            23,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 89,
+          "character": "测",
+          "codepoint": "U+6D4B",
+          "font_glyph_id": 9083,
+          "advance_em": 1.0,
+          "outline_pixels": 907,
+          "ink_bbox": [
+            23,
+            24,
+            78,
+            81
+          ]
+        },
+        {
+          "index": 90,
+          "character": "定",
+          "codepoint": "U+5B9A",
+          "font_glyph_id": 4554,
+          "advance_em": 1.0,
+          "outline_pixels": 665,
+          "ink_bbox": [
+            24,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 91,
+          "character": "上",
+          "codepoint": "U+4E0A",
+          "font_glyph_id": 1082,
+          "advance_em": 1.0,
+          "outline_pixels": 346,
+          "ink_bbox": [
+            24,
+            24,
+            81,
+            77
+          ]
+        },
+        {
+          "index": 92,
+          "character": "限",
+          "codepoint": "U+9650",
+          "font_glyph_id": 19584,
+          "advance_em": 1.0,
+          "outline_pixels": 972,
+          "ink_bbox": [
+            27,
+            25,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 93,
+          "character": "通",
+          "codepoint": "U+901A",
+          "font_glyph_id": 17994,
+          "advance_em": 1.0,
+          "outline_pixels": 904,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 94,
+          "character": "新",
+          "codepoint": "U+65B0",
+          "font_glyph_id": 7136,
+          "advance_em": 1.0,
+          "outline_pixels": 804,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 95,
+          "character": "任",
+          "codepoint": "U+4EFB",
+          "font_glyph_id": 1323,
+          "advance_em": 1.0,
+          "outline_pixels": 684,
+          "ink_bbox": [
+            22,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 96,
+          "character": "诞",
+          "codepoint": "U+8BDE",
+          "font_glyph_id": 16910,
+          "advance_em": 1.0,
+          "outline_pixels": 886,
+          "ink_bbox": [
+            23,
+            25,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 97,
+          "character": "生",
+          "codepoint": "U+751F",
+          "font_glyph_id": 11087,
+          "advance_em": 1.0,
+          "outline_pixels": 550,
+          "ink_bbox": [
+            24,
+            23,
+            80,
+            78
+          ]
+        },
+        {
+          "index": 98,
+          "character": "向",
+          "codepoint": "U+5411",
+          "font_glyph_id": 2625,
+          "advance_em": 1.0,
+          "outline_pixels": 651,
+          "ink_bbox": [
+            29,
+            23,
+            77,
+            81
+          ]
+        },
+        {
+          "index": 99,
+          "character": "同",
+          "codepoint": "U+540C",
+          "font_glyph_id": 2620,
+          "advance_em": 1.0,
+          "outline_pixels": 748,
+          "ink_bbox": [
+            29,
+            25,
+            78,
+            80
+          ]
+        },
+        {
+          "index": 100,
+          "character": "一",
+          "codepoint": "U+4E00",
+          "font_glyph_id": 1072,
+          "advance_em": 1.0,
+          "outline_pixels": 126,
+          "ink_bbox": [
+            24,
+            45,
+            80,
+            51
+          ]
+        },
+        {
+          "index": 101,
+          "character": "系",
+          "codepoint": "U+7CFB",
+          "font_glyph_id": 13099,
+          "advance_em": 1.0,
+          "outline_pixels": 719,
+          "ink_bbox": [
+            24,
+            23,
+            78,
+            80
+          ]
+        },
+        {
+          "index": 102,
+          "character": "谱",
+          "codepoint": "U+8C31",
+          "font_glyph_id": 16993,
+          "advance_em": 1.0,
+          "outline_pixels": 884,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 103,
+          "character": "物",
+          "codepoint": "U+7269",
+          "font_glyph_id": 10393,
+          "advance_em": 1.0,
+          "outline_pixels": 878,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 104,
+          "character": "赐",
+          "codepoint": "U+8D50",
+          "font_glyph_id": 17280,
+          "advance_em": 1.0,
+          "outline_pixels": 1046,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 105,
+          "character": "予",
+          "codepoint": "U+4E88",
+          "font_glyph_id": 1208,
+          "advance_em": 1.0,
+          "outline_pixels": 453,
+          "ink_bbox": [
+            25,
+            25,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 106,
+          "character": "祝",
+          "codepoint": "U+795D",
+          "font_glyph_id": 12173,
+          "advance_em": 1.0,
+          "outline_pixels": 797,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 107,
+          "character": "福",
+          "codepoint": "U+798F",
+          "font_glyph_id": 12223,
+          "advance_em": 1.0,
+          "outline_pixels": 866,
+          "ink_bbox": [
+            22,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 108,
+          "character": "0",
+          "codepoint": "U+0030",
+          "font_glyph_id": 19,
+          "advance_em": 0.5,
+          "outline_pixels": 388,
+          "ink_bbox": [
+            39,
+            31,
+            65,
+            74
+          ]
+        },
+        {
+          "index": 109,
+          "character": "1",
+          "codepoint": "U+0031",
+          "font_glyph_id": 20,
+          "advance_em": 0.5,
+          "outline_pixels": 213,
+          "ink_bbox": [
+            43,
+            31,
+            62,
+            74
+          ]
+        },
+        {
+          "index": 110,
+          "character": "2",
+          "codepoint": "U+0032",
+          "font_glyph_id": 21,
+          "advance_em": 0.5,
+          "outline_pixels": 311,
+          "ink_bbox": [
+            39,
+            31,
+            64,
+            74
+          ]
+        },
+        {
+          "index": 111,
+          "character": "3",
+          "codepoint": "U+0033",
+          "font_glyph_id": 22,
+          "advance_em": 0.5,
+          "outline_pixels": 292,
+          "ink_bbox": [
+            40,
+            31,
+            64,
+            74
+          ]
+        },
+        {
+          "index": 112,
+          "character": "4",
+          "codepoint": "U+0034",
+          "font_glyph_id": 23,
+          "advance_em": 0.5,
+          "outline_pixels": 295,
+          "ink_bbox": [
+            38,
+            31,
+            66,
+            74
+          ]
+        },
+        {
+          "index": 113,
+          "character": "5",
+          "codepoint": "U+0035",
+          "font_glyph_id": 24,
+          "advance_em": 0.5,
+          "outline_pixels": 310,
+          "ink_bbox": [
+            40,
+            31,
+            64,
+            74
+          ]
+        },
+        {
+          "index": 114,
+          "character": "6",
+          "codepoint": "U+0036",
+          "font_glyph_id": 25,
+          "advance_em": 0.5,
+          "outline_pixels": 373,
+          "ink_bbox": [
+            39,
+            31,
+            65,
+            74
+          ]
+        },
+        {
+          "index": 115,
+          "character": "7",
+          "codepoint": "U+0037",
+          "font_glyph_id": 26,
+          "advance_em": 0.5,
+          "outline_pixels": 251,
+          "ink_bbox": [
+            40,
+            31,
+            64,
+            74
+          ]
+        },
+        {
+          "index": 116,
+          "character": "8",
+          "codepoint": "U+0038",
+          "font_glyph_id": 27,
+          "advance_em": 0.5,
+          "outline_pixels": 362,
+          "ink_bbox": [
+            39,
+            31,
+            64,
+            74
+          ]
+        },
+        {
+          "index": 117,
+          "character": "9",
+          "codepoint": "U+0039",
+          "font_glyph_id": 28,
+          "advance_em": 0.5,
+          "outline_pixels": 368,
+          "ink_bbox": [
+            39,
+            31,
+            64,
+            74
+          ]
+        },
+        {
+          "index": 118,
+          "character": "融",
+          "codepoint": "U+878D",
+          "font_glyph_id": 15805,
+          "advance_em": 1.0,
+          "outline_pixels": 1083,
+          "ink_bbox": [
+            25,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 119,
+          "character": "合",
+          "codepoint": "U+5408",
+          "font_glyph_id": 2616,
+          "advance_em": 1.0,
+          "outline_pixels": 557,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 120,
+          "character": "究",
+          "codepoint": "U+7A76",
+          "font_glyph_id": 12454,
+          "advance_em": 1.0,
+          "outline_pixels": 636,
+          "ink_bbox": [
+            26,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 121,
+          "character": "极",
+          "codepoint": "U+6781",
+          "font_glyph_id": 7601,
+          "advance_em": 1.0,
+          "outline_pixels": 856,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 122,
+          "character": "独",
+          "codepoint": "U+72EC",
+          "font_glyph_id": 10524,
+          "advance_em": 1.0,
+          "outline_pixels": 944,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 123,
+          "character": "有",
+          "codepoint": "U+6709",
+          "font_glyph_id": 7481,
+          "advance_em": 1.0,
+          "outline_pixels": 631,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 124,
+          "character": "种",
+          "codepoint": "U+79CD",
+          "font_glyph_id": 12285,
+          "advance_em": 1.0,
+          "outline_pixels": 717,
+          "ink_bbox": [
+            23,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 125,
+          "character": "吞",
+          "codepoint": "U+541E",
+          "font_glyph_id": 2638,
+          "advance_em": 1.0,
+          "outline_pixels": 689,
+          "ink_bbox": [
+            24,
+            25,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 126,
+          "character": "噬",
+          "codepoint": "U+566C",
+          "font_glyph_id": 3228,
+          "advance_em": 1.0,
+          "outline_pixels": 968,
+          "ink_bbox": [
+            25,
+            24,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 127,
+          "character": "资",
+          "codepoint": "U+8D44",
+          "font_glyph_id": 17268,
+          "advance_em": 1.0,
+          "outline_pixels": 753,
+          "ink_bbox": [
+            25,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 128,
+          "character": "格",
+          "codepoint": "U+683C",
+          "font_glyph_id": 7788,
+          "advance_em": 1.0,
+          "outline_pixels": 838,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 129,
+          "character": "献",
+          "codepoint": "U+732E",
+          "font_glyph_id": 10590,
+          "advance_em": 1.0,
+          "outline_pixels": 947,
+          "ink_bbox": [
+            23,
+            23,
+            82,
+            81
+          ]
+        },
+        {
+          "index": 130,
+          "character": "数",
+          "codepoint": "U+6570",
+          "font_glyph_id": 7072,
+          "advance_em": 1.0,
+          "outline_pixels": 921,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 131,
+          "character": "量",
+          "codepoint": "U+91CF",
+          "font_glyph_id": 18431,
+          "advance_em": 1.0,
+          "outline_pixels": 903,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 132,
+          "character": "后",
+          "codepoint": "U+540E",
+          "font_glyph_id": 2622,
+          "advance_em": 1.0,
+          "outline_pixels": 544,
+          "ink_bbox": [
+            23,
+            24,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 133,
+          "character": "即",
+          "codepoint": "U+5373",
+          "font_glyph_id": 2467,
+          "advance_em": 1.0,
+          "outline_pixels": 759,
+          "ink_bbox": [
+            27,
+            25,
+            77,
+            81
+          ]
+        },
+        {
+          "index": 134,
+          "character": "可",
+          "codepoint": "U+53EF",
+          "font_glyph_id": 2591,
+          "advance_em": 1.0,
+          "outline_pixels": 556,
+          "ink_bbox": [
+            24,
+            26,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 135,
+          "character": "勇",
+          "codepoint": "U+52C7",
+          "font_glyph_id": 2295,
+          "advance_em": 1.0,
+          "outline_pixels": 760,
+          "ink_bbox": [
+            25,
+            24,
+            75,
+            81
+          ]
+        },
+        {
+          "index": 136,
+          "character": "者",
+          "codepoint": "U+8005",
+          "font_glyph_id": 13877,
+          "advance_em": 1.0,
+          "outline_pixels": 695,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 137,
+          "character": "卵",
+          "codepoint": "U+5375",
+          "font_glyph_id": 2469,
+          "advance_em": 1.0,
+          "outline_pixels": 772,
+          "ink_bbox": [
+            25,
+            23,
+            78,
+            81
+          ]
+        },
+        {
+          "index": 138,
+          "character": "容",
+          "codepoint": "U+5BB9",
+          "font_glyph_id": 4585,
+          "advance_em": 1.0,
+          "outline_pixels": 745,
+          "ink_bbox": [
+            24,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 139,
+          "character": "器",
+          "codepoint": "U+5668",
+          "font_glyph_id": 3224,
+          "advance_em": 1.0,
+          "outline_pixels": 975,
+          "ink_bbox": [
+            23,
+            25,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 140,
+          "character": "蜕",
+          "codepoint": "U+8715",
+          "font_glyph_id": 15685,
+          "advance_em": 1.0,
+          "outline_pixels": 922,
+          "ink_bbox": [
+            24,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 141,
+          "character": "变",
+          "codepoint": "U+53D8",
+          "font_glyph_id": 2568,
+          "advance_em": 1.0,
+          "outline_pixels": 765,
+          "ink_bbox": [
+            23,
+            22,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 142,
+          "character": "静",
+          "codepoint": "U+9759",
+          "font_glyph_id": 19849,
+          "advance_em": 1.0,
+          "outline_pixels": 972,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            82
+          ]
+        },
+        {
+          "index": 143,
+          "character": "候",
+          "codepoint": "U+5019",
+          "font_glyph_id": 1609,
+          "advance_em": 1.0,
+          "outline_pixels": 875,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 144,
+          "character": "大",
+          "codepoint": "U+5927",
+          "font_glyph_id": 3927,
+          "advance_em": 1.0,
+          "outline_pixels": 478,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 145,
+          "character": "幅",
+          "codepoint": "U+5E45",
+          "font_glyph_id": 5237,
+          "advance_em": 1.0,
+          "outline_pixels": 996,
+          "ink_bbox": [
+            25,
+            24,
+            80,
+            82
+          ]
+        },
+        {
+          "index": 146,
+          "character": "族",
+          "codepoint": "U+65CF",
+          "font_glyph_id": 7167,
+          "advance_em": 1.0,
+          "outline_pixels": 804,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 147,
+          "character": "交",
+          "codepoint": "U+4EA4",
+          "font_glyph_id": 1236,
+          "advance_em": 1.0,
+          "outline_pixels": 596,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 148,
+          "character": "申",
+          "codepoint": "U+7533",
+          "font_glyph_id": 11107,
+          "advance_em": 1.0,
+          "outline_pixels": 614,
+          "ink_bbox": [
+            31,
+            23,
+            75,
+            81
+          ]
+        },
+        {
+          "index": 149,
+          "character": "请",
+          "codepoint": "U+8BF7",
+          "font_glyph_id": 16935,
+          "advance_em": 1.0,
+          "outline_pixels": 837,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 150,
+          "character": "求",
+          "codepoint": "U+6C42",
+          "font_glyph_id": 8818,
+          "advance_em": 1.0,
+          "outline_pixels": 732,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 151,
+          "character": "准",
+          "codepoint": "U+51C6",
+          "font_glyph_id": 2038,
+          "advance_em": 1.0,
+          "outline_pixels": 898,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 152,
+          "character": "功",
+          "codepoint": "U+529F",
+          "font_glyph_id": 2255,
+          "advance_em": 1.0,
+          "outline_pixels": 659,
+          "ink_bbox": [
+            24,
+            23,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 153,
+          "character": "固",
+          "codepoint": "U+56FA",
+          "font_glyph_id": 3370,
+          "advance_em": 1.0,
+          "outline_pixels": 839,
+          "ink_bbox": [
+            28,
+            23,
+            77,
+            81
+          ]
+        },
+        {
+          "index": 154,
+          "character": "额",
+          "codepoint": "U+989D",
+          "font_glyph_id": 20173,
+          "advance_em": 1.0,
+          "outline_pixels": 938,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 155,
+          "character": "外",
+          "codepoint": "U+5916",
+          "font_glyph_id": 3910,
+          "advance_em": 1.0,
+          "outline_pixels": 629,
+          "ink_bbox": [
+            24,
+            24,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 156,
+          "character": "普",
+          "codepoint": "U+666E",
+          "font_glyph_id": 7326,
+          "advance_em": 1.0,
+          "outline_pixels": 847,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 157,
+          "character": "抗",
+          "codepoint": "U+6297",
+          "font_glyph_id": 6343,
+          "advance_em": 1.0,
+          "outline_pixels": 798,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 158,
+          "character": "性",
+          "codepoint": "U+6027",
+          "font_glyph_id": 5719,
+          "advance_em": 1.0,
+          "outline_pixels": 686,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 159,
+          "character": "因",
+          "codepoint": "U+56E0",
+          "font_glyph_id": 3344,
+          "advance_em": 1.0,
+          "outline_pixels": 803,
+          "ink_bbox": [
+            28,
+            25,
+            77,
+            80
+          ]
+        },
+        {
+          "index": 160,
+          "character": "而",
+          "codepoint": "U+800C",
+          "font_glyph_id": 13884,
+          "advance_em": 1.0,
+          "outline_pixels": 822,
+          "ink_bbox": [
+            24,
+            25,
+            80,
+            80
+          ]
+        }
+      ],
+      "include": {
+        "path": "shaders/include/ceremony_glyphs.glsl",
+        "sha256": "63b527e710cef513c1a000b7c81b0a101bfb89f6c522e59255bb57b37195c126"
+      },
+      "texture": {
+        "path": "textures/ceremony/glyphs.png",
+        "width": 1664,
+        "height": 1144,
+        "sha256": "f78754072a0821983130fa5340c64f8f03728a37b813729b7872d2577bff9cda"
+      }
+    },
+    "raphael": {
+      "source": "localization/greatsage/shaders/zh_cn/raphael.json",
+      "source_sha256": "1c6647472f7e2c70b7e37a3ab94573bbbcadda5b4849af53097f43eafeabb07d",
+      "symbol_count": 18,
+      "char_entry_count": 59,
+      "glyph_count": 35,
+      "symbols": {
+        "T_KOKU": {
+          "text": "告",
+          "offset": 0,
+          "count": 1,
+          "width": 1.0,
+          "glyph_indices": [
+            0
+          ]
+        },
+        "T_DAIKENJA": {
+          "text": "大贤者",
+          "offset": 1,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            1,
+            2,
+            3
+          ]
+        },
+        "T_UNIQUE": {
+          "text": "独有技能",
+          "offset": 4,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "T_GREAT": {
+          "text": "大",
+          "offset": 8,
+          "count": 1,
+          "width": 1.0,
+          "glyph_indices": [
+            1
+          ]
+        },
+        "T_SAGE": {
+          "text": "贤者",
+          "offset": 9,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            2,
+            3
+          ]
+        },
+        "T_REQ1": {
+          "text": "大贤者",
+          "offset": 11,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            1,
+            2,
+            3
+          ]
+        },
+        "T_REQ2": {
+          "text": "申请进化",
+          "offset": 14,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "T_RYO": {
+          "text": "解",
+          "offset": 18,
+          "count": 1,
+          "width": 1.0,
+          "glyph_indices": [
+            12
+          ]
+        },
+        "T_JURI": {
+          "text": "大贤者的申请已受理",
+          "offset": 19,
+          "count": 9,
+          "width": 9.0,
+          "glyph_indices": [
+            1,
+            2,
+            3,
+            13,
+            8,
+            9,
+            14,
+            15,
+            16
+          ]
+        },
+        "T_CHOUSEN": {
+          "text": "大贤者尝试进化",
+          "offset": 28,
+          "count": 7,
+          "width": 7.0,
+          "glyph_indices": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            10,
+            11
+          ]
+        },
+        "T_SHIPPAI1": {
+          "text": "失",
+          "offset": 35,
+          "count": 1,
+          "width": 1.0,
+          "glyph_indices": [
+            19
+          ]
+        },
+        "T_SHIPPAI2": {
+          "text": "败",
+          "offset": 36,
+          "count": 1,
+          "width": 1.0,
+          "glyph_indices": [
+            20
+          ]
+        },
+        "T_SAIDO": {
+          "text": "再次",
+          "offset": 37,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            21,
+            22
+          ]
+        },
+        "T_JIKKOU": {
+          "text": "执行",
+          "offset": 39,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            23,
+            24
+          ]
+        },
+        "T_FAILURE": {
+          "text": "失败",
+          "offset": 41,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            19,
+            20
+          ]
+        },
+        "T_CHIE": {
+          "text": "智慧之王",
+          "offset": 43,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        "T_ULTIMATE": {
+          "text": "究极技能",
+          "offset": 47,
+          "count": 4,
+          "width": 4.0,
+          "glyph_indices": [
+            29,
+            30,
+            6,
+            7
+          ]
+        },
+        "T_LORD": {
+          "text": "智慧之王·拉斐尔",
+          "offset": 51,
+          "count": 8,
+          "width": 8.0,
+          "glyph_indices": [
+            25,
+            26,
+            27,
+            28,
+            31,
+            32,
+            33,
+            34
+          ]
+        }
+      },
+      "glyphs": [
+        {
+          "index": 0,
+          "character": "告",
+          "codepoint": "U+544A",
+          "font_glyph_id": 2682,
+          "advance_em": 1.0,
+          "outline_pixels": 629,
+          "ink_bbox": [
+            25,
+            23,
+            79,
+            82
+          ]
+        },
+        {
+          "index": 1,
+          "character": "大",
+          "codepoint": "U+5927",
+          "font_glyph_id": 3927,
+          "advance_em": 1.0,
+          "outline_pixels": 478,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 2,
+          "character": "贤",
+          "codepoint": "U+8D24",
+          "font_glyph_id": 17236,
+          "advance_em": 1.0,
+          "outline_pixels": 763,
+          "ink_bbox": [
+            25,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 3,
+          "character": "者",
+          "codepoint": "U+8005",
+          "font_glyph_id": 13877,
+          "advance_em": 1.0,
+          "outline_pixels": 695,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 4,
+          "character": "独",
+          "codepoint": "U+72EC",
+          "font_glyph_id": 10524,
+          "advance_em": 1.0,
+          "outline_pixels": 944,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 5,
+          "character": "有",
+          "codepoint": "U+6709",
+          "font_glyph_id": 7481,
+          "advance_em": 1.0,
+          "outline_pixels": 631,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 6,
+          "character": "技",
+          "codepoint": "U+6280",
+          "font_glyph_id": 6320,
+          "advance_em": 1.0,
+          "outline_pixels": 814,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 7,
+          "character": "能",
+          "codepoint": "U+80FD",
+          "font_glyph_id": 14125,
+          "advance_em": 1.0,
+          "outline_pixels": 930,
+          "ink_bbox": [
+            25,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 8,
+          "character": "申",
+          "codepoint": "U+7533",
+          "font_glyph_id": 11107,
+          "advance_em": 1.0,
+          "outline_pixels": 614,
+          "ink_bbox": [
+            31,
+            23,
+            75,
+            81
+          ]
+        },
+        {
+          "index": 9,
+          "character": "请",
+          "codepoint": "U+8BF7",
+          "font_glyph_id": 16935,
+          "advance_em": 1.0,
+          "outline_pixels": 837,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 10,
+          "character": "进",
+          "codepoint": "U+8FDB",
+          "font_glyph_id": 17931,
+          "advance_em": 1.0,
+          "outline_pixels": 811,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 11,
+          "character": "化",
+          "codepoint": "U+5316",
+          "font_glyph_id": 2374,
+          "advance_em": 1.0,
+          "outline_pixels": 693,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 12,
+          "character": "解",
+          "codepoint": "U+89E3",
+          "font_glyph_id": 16403,
+          "advance_em": 1.0,
+          "outline_pixels": 975,
+          "ink_bbox": [
+            22,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 13,
+          "character": "的",
+          "codepoint": "U+7684",
+          "font_glyph_id": 11444,
+          "advance_em": 1.0,
+          "outline_pixels": 783,
+          "ink_bbox": [
+            28,
+            23,
+            79,
+            80
+          ]
+        },
+        {
+          "index": 14,
+          "character": "已",
+          "codepoint": "U+5DF2",
+          "font_glyph_id": 5154,
+          "advance_em": 1.0,
+          "outline_pixels": 573,
+          "ink_bbox": [
+            30,
+            26,
+            79,
+            77
+          ]
+        },
+        {
+          "index": 15,
+          "character": "受",
+          "codepoint": "U+53D7",
+          "font_glyph_id": 2567,
+          "advance_em": 1.0,
+          "outline_pixels": 731,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 16,
+          "character": "理",
+          "codepoint": "U+7406",
+          "font_glyph_id": 10806,
+          "advance_em": 1.0,
+          "outline_pixels": 862,
+          "ink_bbox": [
+            24,
+            26,
+            81,
+            78
+          ]
+        },
+        {
+          "index": 17,
+          "character": "尝",
+          "codepoint": "U+5C1D",
+          "font_glyph_id": 4685,
+          "advance_em": 1.0,
+          "outline_pixels": 654,
+          "ink_bbox": [
+            25,
+            23,
+            80,
+            80
+          ]
+        },
+        {
+          "index": 18,
+          "character": "试",
+          "codepoint": "U+8BD5",
+          "font_glyph_id": 16901,
+          "advance_em": 1.0,
+          "outline_pixels": 737,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 19,
+          "character": "失",
+          "codepoint": "U+5931",
+          "font_glyph_id": 3937,
+          "advance_em": 1.0,
+          "outline_pixels": 548,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 20,
+          "character": "败",
+          "codepoint": "U+8D25",
+          "font_glyph_id": 17237,
+          "advance_em": 1.0,
+          "outline_pixels": 903,
+          "ink_bbox": [
+            23,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 21,
+          "character": "再",
+          "codepoint": "U+518D",
+          "font_glyph_id": 1981,
+          "advance_em": 1.0,
+          "outline_pixels": 799,
+          "ink_bbox": [
+            24,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 22,
+          "character": "次",
+          "codepoint": "U+6B21",
+          "font_glyph_id": 8529,
+          "advance_em": 1.0,
+          "outline_pixels": 611,
+          "ink_bbox": [
+            25,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 23,
+          "character": "执",
+          "codepoint": "U+6267",
+          "font_glyph_id": 6295,
+          "advance_em": 1.0,
+          "outline_pixels": 770,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 24,
+          "character": "行",
+          "codepoint": "U+884C",
+          "font_glyph_id": 15996,
+          "advance_em": 1.0,
+          "outline_pixels": 539,
+          "ink_bbox": [
+            24,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 25,
+          "character": "智",
+          "codepoint": "U+667A",
+          "font_glyph_id": 7338,
+          "advance_em": 1.0,
+          "outline_pixels": 717,
+          "ink_bbox": [
+            25,
+            23,
+            78,
+            81
+          ]
+        },
+        {
+          "index": 26,
+          "character": "慧",
+          "codepoint": "U+6167",
+          "font_glyph_id": 6039,
+          "advance_em": 1.0,
+          "outline_pixels": 933,
+          "ink_bbox": [
+            25,
+            23,
+            79,
+            79
+          ]
+        },
+        {
+          "index": 27,
+          "character": "之",
+          "codepoint": "U+4E4B",
+          "font_glyph_id": 1147,
+          "advance_em": 1.0,
+          "outline_pixels": 476,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 28,
+          "character": "王",
+          "codepoint": "U+738B",
+          "font_glyph_id": 10683,
+          "advance_em": 1.0,
+          "outline_pixels": 486,
+          "ink_bbox": [
+            24,
+            28,
+            80,
+            77
+          ]
+        },
+        {
+          "index": 29,
+          "character": "究",
+          "codepoint": "U+7A76",
+          "font_glyph_id": 12454,
+          "advance_em": 1.0,
+          "outline_pixels": 636,
+          "ink_bbox": [
+            26,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 30,
+          "character": "极",
+          "codepoint": "U+6781",
+          "font_glyph_id": 7601,
+          "advance_em": 1.0,
+          "outline_pixels": 856,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 31,
+          "character": "·",
+          "codepoint": "U+00B7",
+          "font_glyph_id": 103,
+          "advance_em": 1.0,
+          "outline_pixels": 169,
+          "ink_bbox": [
+            45,
+            45,
+            59,
+            59
+          ]
+        },
+        {
+          "index": 32,
+          "character": "拉",
+          "codepoint": "U+62C9",
+          "font_glyph_id": 6393,
+          "advance_em": 1.0,
+          "outline_pixels": 672,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 33,
+          "character": "斐",
+          "codepoint": "U+6590",
+          "font_glyph_id": 7104,
+          "advance_em": 1.0,
+          "outline_pixels": 761,
+          "ink_bbox": [
+            24,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 34,
+          "character": "尔",
+          "codepoint": "U+5C14",
+          "font_glyph_id": 4676,
+          "advance_em": 1.0,
+          "outline_pixels": 548,
+          "ink_bbox": [
+            24,
+            23,
+            78,
+            81
+          ]
+        }
+      ],
+      "include": {
+        "path": "shaders/include/raphael_glyphs.glsl",
+        "sha256": "090144a39d347c3437274423cff21478fe75c5eda57b95c956c487f87c29cb5f"
+      },
+      "texture": {
+        "path": "textures/raphael/glyphs.png",
+        "width": 1664,
+        "height": 312,
+        "sha256": "cc7137693a3ca495dfebe94295d6d6286bcf4460812f4bc8826442774b8d3852"
+      }
+    },
+    "menu": {
+      "source": "localization/greatsage/shaders/zh_cn/menu.json",
+      "source_sha256": "4cb0311147c8e512ffa01a2370a849fa34f6be4201f4a0d4973b45ce05f32e31",
+      "symbol_count": 8,
+      "char_entry_count": 17,
+      "glyph_count": 17,
+      "symbols": {
+        "T_M0": {
+          "text": "解析",
+          "offset": 0,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            0,
+            1
+          ]
+        },
+        "T_M1": {
+          "text": "分配",
+          "offset": 2,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            2,
+            3
+          ]
+        },
+        "T_M2": {
+          "text": "成长",
+          "offset": 4,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            4,
+            5
+          ]
+        },
+        "T_M3": {
+          "text": "能力",
+          "offset": 6,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            6,
+            7
+          ]
+        },
+        "T_M4": {
+          "text": "观测",
+          "offset": 8,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            8,
+            9
+          ]
+        },
+        "T_M5": {
+          "text": "战斗",
+          "offset": 10,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            10,
+            11
+          ]
+        },
+        "T_M6": {
+          "text": "设置",
+          "offset": 12,
+          "count": 2,
+          "width": 2.0,
+          "glyph_indices": [
+            12,
+            13
+          ]
+        },
+        "T_TITLE": {
+          "text": "大贤者",
+          "offset": 14,
+          "count": 3,
+          "width": 3.0,
+          "glyph_indices": [
+            14,
+            15,
+            16
+          ]
+        }
+      },
+      "glyphs": [
+        {
+          "index": 0,
+          "character": "解",
+          "codepoint": "U+89E3",
+          "font_glyph_id": 16403,
+          "advance_em": 1.0,
+          "outline_pixels": 975,
+          "ink_bbox": [
+            22,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 1,
+          "character": "析",
+          "codepoint": "U+6790",
+          "font_glyph_id": 7616,
+          "advance_em": 1.0,
+          "outline_pixels": 789,
+          "ink_bbox": [
+            24,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 2,
+          "character": "分",
+          "codepoint": "U+5206",
+          "font_glyph_id": 2102,
+          "advance_em": 1.0,
+          "outline_pixels": 507,
+          "ink_bbox": [
+            24,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 3,
+          "character": "配",
+          "codepoint": "U+914D",
+          "font_glyph_id": 18301,
+          "advance_em": 1.0,
+          "outline_pixels": 982,
+          "ink_bbox": [
+            23,
+            26,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 4,
+          "character": "成",
+          "codepoint": "U+6210",
+          "font_glyph_id": 6208,
+          "advance_em": 1.0,
+          "outline_pixels": 829,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 5,
+          "character": "长",
+          "codepoint": "U+957F",
+          "font_glyph_id": 19375,
+          "advance_em": 1.0,
+          "outline_pixels": 599,
+          "ink_bbox": [
+            23,
+            24,
+            81,
+            80
+          ]
+        },
+        {
+          "index": 6,
+          "character": "能",
+          "codepoint": "U+80FD",
+          "font_glyph_id": 14125,
+          "advance_em": 1.0,
+          "outline_pixels": 930,
+          "ink_bbox": [
+            25,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 7,
+          "character": "力",
+          "codepoint": "U+529B",
+          "font_glyph_id": 2251,
+          "advance_em": 1.0,
+          "outline_pixels": 468,
+          "ink_bbox": [
+            24,
+            23,
+            78,
+            81
+          ]
+        },
+        {
+          "index": 8,
+          "character": "观",
+          "codepoint": "U+89C2",
+          "font_glyph_id": 16370,
+          "advance_em": 1.0,
+          "outline_pixels": 857,
+          "ink_bbox": [
+            23,
+            25,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 9,
+          "character": "测",
+          "codepoint": "U+6D4B",
+          "font_glyph_id": 9083,
+          "advance_em": 1.0,
+          "outline_pixels": 907,
+          "ink_bbox": [
+            23,
+            24,
+            78,
+            81
+          ]
+        },
+        {
+          "index": 10,
+          "character": "战",
+          "codepoint": "U+6218",
+          "font_glyph_id": 6216,
+          "advance_em": 1.0,
+          "outline_pixels": 860,
+          "ink_bbox": [
+            26,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 11,
+          "character": "斗",
+          "codepoint": "U+6597",
+          "font_glyph_id": 7111,
+          "advance_em": 1.0,
+          "outline_pixels": 403,
+          "ink_bbox": [
+            25,
+            24,
+            79,
+            81
+          ]
+        },
+        {
+          "index": 12,
+          "character": "设",
+          "codepoint": "U+8BBE",
+          "font_glyph_id": 16878,
+          "advance_em": 1.0,
+          "outline_pixels": 726,
+          "ink_bbox": [
+            24,
+            24,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 13,
+          "character": "置",
+          "codepoint": "U+7F6E",
+          "font_glyph_id": 13726,
+          "advance_em": 1.0,
+          "outline_pixels": 1015,
+          "ink_bbox": [
+            22,
+            24,
+            81,
+            79
+          ]
+        },
+        {
+          "index": 14,
+          "character": "大",
+          "codepoint": "U+5927",
+          "font_glyph_id": 3927,
+          "advance_em": 1.0,
+          "outline_pixels": 478,
+          "ink_bbox": [
+            23,
+            23,
+            81,
+            81
+          ]
+        },
+        {
+          "index": 15,
+          "character": "贤",
+          "codepoint": "U+8D24",
+          "font_glyph_id": 17236,
+          "advance_em": 1.0,
+          "outline_pixels": 763,
+          "ink_bbox": [
+            25,
+            23,
+            80,
+            81
+          ]
+        },
+        {
+          "index": 16,
+          "character": "者",
+          "codepoint": "U+8005",
+          "font_glyph_id": 13877,
+          "advance_em": 1.0,
+          "outline_pixels": 695,
+          "ink_bbox": [
+            23,
+            24,
+            80,
+            81
+          ]
+        }
+      ],
+      "include": {
+        "path": "shaders/include/sage_menu_glyphs.glsl",
+        "sha256": "92530d5a0c21e5f72ad99cd196dad8ebfaae5783504d74e9af323f0f4556c343"
+      },
+      "texture": {
+        "path": "textures/menu/glyphs.png",
+        "width": 1664,
+        "height": 208,
+        "sha256": "1ad125c4582bd73cf4ab66c9f3b9a70f07cd2c4204fd1616b7cc59ee4aaaf217"
+      }
+    }
+  },
+  "generator_sha256": "943b8576d4a07096978fedb3faa5d94c5b1cd2865911d27fb14d291a06a0a6f8"
+}

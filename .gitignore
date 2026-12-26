@@ -1,0 +1,17 @@
+/.gradle/
+/build/
+/run/
+/run-data/
+/logs/
+/lib/
+/.idea/
+/.vscode/
+/.settings/
+/.classpath
+/.project
+/out/
+*.iml
+*.log
+*.zip
+*.jar
+!gradle/wrapper/gradle-wrapper.jar

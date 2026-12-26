@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "justenoughbreeding"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tensura"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "tensura",
+  "input_entity": "tensura:knight_spider",
+  "inputs": {
+    "type": "tensura_tno:food_component"
+  },
+  "tamed": true
+}
