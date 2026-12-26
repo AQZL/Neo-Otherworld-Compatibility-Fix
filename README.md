@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Minecraft 1.21.1</strong> &nbsp; · &nbsp; <strong>NeoForge</strong> &nbsp; · &nbsp; <a href="https://github.com/AQZL">AblazeAQZL</a>
+  <strong>Minecraft 1.21.1</strong> · <strong>NeoForge</strong> ·&nbsp;<a href="https://github.com/AQZL">AblazeAQZL</a>
 </p>
 
 <p align="center">
@@ -24,6 +24,6 @@
 </p>
 
 <p align="center">
-  For noncommercial use, you may modify the code and share the full mod for free.<br>
-  Keep the <strong>original race models</strong> intact. You need permission to extract, edit, reuse or share them separately.
+  You may modify the code and share the full mod for free. No commercial use.<br>
+  You need permission to extract, edit, reuse or separately distribute the <strong>original&nbsp;race&nbsp;models</strong>.
 </p>
