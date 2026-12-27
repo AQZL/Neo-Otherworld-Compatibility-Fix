@@ -3,25 +3,25 @@ package com.tensura_tno.client.compat;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import it.unimi.dsi.fastutil.objects.Object2ObjectOpenHashMap;
 import java.util.Map;
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.RenderFrameEvent;
+import net.neoforged.neoforge.common.NeoForge;
 
-@EventBusSubscriber(modid = "tensura_tno", value = Dist.CLIENT)
 public final class MoreSkillsVfxFrame {
     private static final Map<String, Boolean> DECISIONS = new Object2ObjectOpenHashMap<>();
     private static volatile Thread renderThread;
 
+    static {
+        NeoForge.EVENT_BUS.addListener(MoreSkillsVfxFrame::begin);
+        NeoForge.EVENT_BUS.addListener(MoreSkillsVfxFrame::end);
+    }
+
     private MoreSkillsVfxFrame() {}
 
-    @SubscribeEvent
     public static void begin(RenderFrameEvent.Pre event) {
         DECISIONS.clear();
         renderThread = Thread.currentThread();
     }
 
-    @SubscribeEvent
     public static void end(RenderFrameEvent.Post event) {
         renderThread = null;
         DECISIONS.clear();

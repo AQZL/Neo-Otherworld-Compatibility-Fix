@@ -4,6 +4,7 @@ import com.tensura_tno.compat.TensuraAttackEffectsSelector;
 import com.tensura_tno.compat.ftbchunks.FtbRegionWriteHooks;
 import com.tensura_tno.compat.greatsage.GreatSageCompat;
 import com.tensura_tno.compat.kubejs.KubeJsWebHooks;
+import com.tensura_tno.compat.moreskills.MoreSkillsRenderHooks;
 import java.io.IOException;
 import java.io.InputStream;
 import java.lang.reflect.Field;
@@ -111,6 +112,9 @@ public final class IceAndFireMixinPlugin implements IMixinConfigPlugin {
             return false;
         }
         String simpleName = mixinClassName.substring(mixinClassName.lastIndexOf('.') + 1);
+        if (simpleName.startsWith("MoreSkills") || simpleName.equals("CosmicEntropyIdleLogoMixin")) {
+            return MoreSkillsRenderHooks.supported(MixinService.getService().getBytecodeProvider(), targetClassName, simpleName);
+        }
         if (simpleName.equals("KubeJsWebServerMixin")) {
             return KubeJsWebHooks.supported(MixinService.getService().getBytecodeProvider(), targetClassName);
         }

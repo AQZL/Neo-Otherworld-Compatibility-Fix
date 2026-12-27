@@ -2,9 +2,7 @@ package com.tensura_tno.client.compat;
 
 import com.tensura_tno.TensuraTNOMod;
 import java.lang.reflect.Field;
-import java.lang.reflect.Modifier;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Comparator;
 import java.util.IdentityHashMap;
 import java.util.Iterator;
@@ -14,7 +12,6 @@ import java.util.Map;
 import java.util.NoSuchElementException;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.ParticleStatus;
-import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.culling.Frustum;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
@@ -30,16 +27,6 @@ public final class MoreSkillsElfariaVfxOptimizer {
     private static final MeshBudget MID_MESH_BUDGET = new MeshBudget(8, 64, 8, 12, 96, 40);
     private static final MeshBudget FAR_MESH_BUDGET = new MeshBudget(4, 36, 4, 8, 48, 20);
 
-    private static final String[] EFFECT_RENDERERS = {
-            "com.github.wal_bos.moreskills.client.fx.ElfariaMyrdasFridolieteVfxClient",
-            "com.github.wal_bos.moreskills.client.fx.ElfariaFruzelCardeneiaVfxClient",
-            "com.github.wal_bos.moreskills.client.fx.ElfariaGlaciaLastAlbisVfxClient",
-            "com.github.wal_bos.moreskills.client.fx.ElfariaStellasNateaVfxClient",
-            "com.github.wal_bos.moreskills.client.fx.ElfariaPassiveIceStepsVfxClient",
-            "com.github.wal_bos.moreskills.client.fx.ElfariaArsWeissBloomVfxClient",
-            "com.github.wal_bos.moreskills.client.fx.ElfariaOpIceShineVfxClient"
-    };
-
     private static final IdentityHashMap<List<?>, Selection> FRAME_SELECTIONS = new IdentityHashMap<>();
     private static final ClassValue<EffectLayout> EFFECT_LAYOUTS = new ClassValue<>() {
         @Override
@@ -50,7 +37,6 @@ public final class MoreSkillsElfariaVfxOptimizer {
 
     private static FrameContext frameContext;
     private static Detail currentDetail = Detail.ORIGINAL;
-    private static ClientLevel observedLevel;
     private static boolean reflectionWarningLogged;
 
     private MoreSkillsElfariaVfxOptimizer() {
@@ -80,18 +66,6 @@ public final class MoreSkillsElfariaVfxOptimizer {
         frameContext = null;
         currentDetail = Detail.ORIGINAL;
         FRAME_SELECTIONS.clear();
-    }
-
-    public static void observeClientLevel() {
-        ClientLevel currentLevel = Minecraft.getInstance().level;
-        if (observedLevel == null) {
-            observedLevel = currentLevel;
-            return;
-        }
-        if (currentLevel != observedLevel) {
-            clearEffectCollections();
-            observedLevel = currentLevel;
-        }
     }
 
     public static boolean isEffectivelyEmpty(List<?> effects) {
@@ -310,38 +284,14 @@ public final class MoreSkillsElfariaVfxOptimizer {
                 && Double.isFinite(value.z);
     }
 
-    private static void clearEffectCollections() {
-        ClassLoader loader = Thread.currentThread().getContextClassLoader();
-        for (String className : EFFECT_RENDERERS) {
-            try {
-                Class<?> renderer = Class.forName(className, false, loader);
-                for (Field field : renderer.getDeclaredFields()) {
-                    if (!Modifier.isStatic(field.getModifiers())
-                            || !Collection.class.isAssignableFrom(field.getType())
-                            || !field.trySetAccessible()) {
-                        continue;
-                    }
-                    Object value = field.get(null);
-                    if (value instanceof Collection<?> collection) {
-                        collection.clear();
-                    }
-                }
-            } catch (ReflectiveOperationException | RuntimeException exception) {
-                warnReflectionFailure(null, exception);
-                return;
-            }
-        }
-    }
-
     private static void warnReflectionFailure(Class<?> effectType, Throwable throwable) {
         if (reflectionWarningLogged) {
             return;
         }
         reflectionWarningLogged = true;
-        String target = effectType == null ? "renderer lists" : effectType.getName();
         TensuraTNOMod.LOGGER.warn(
                 "[TensuraTNO] MoreSkills Elfaria optimization could not inspect {}; using original rendering",
-                target,
+                effectType.getName(),
                 throwable
         );
     }

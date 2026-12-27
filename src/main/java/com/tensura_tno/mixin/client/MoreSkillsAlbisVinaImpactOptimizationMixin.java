@@ -1,5 +1,7 @@
 package com.tensura_tno.mixin.client;
 
+import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.tensura_tno.client.compat.MoreSkillsAlbisVinaVfxOptimizer;
 import net.minecraft.util.Mth;
 import net.minecraft.world.phys.Vec3;
@@ -11,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Constant;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyConstant;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Pseudo
@@ -21,24 +22,32 @@ public abstract class MoreSkillsAlbisVinaImpactOptimizationMixin {
     private final long[] tensuraTno$surfaceKeys = new long[TENSURA_TNO$CACHE_SIZE];
     private final double[] tensuraTno$surfaceValues = new double[TENSURA_TNO$CACHE_SIZE];
     private final int[] tensuraTno$surfaceGenerations = new int[TENSURA_TNO$CACHE_SIZE];
-    private int tensuraTno$surfaceGeneration = 1;
+    private int tensuraTno$surfaceGeneration;
+    private double tensuraTno$surfaceHint = Double.NaN;
 
     @Shadow private Vec3 origin;
     @Shadow private float visualRadius;
+    @Shadow private double baseY;
 
-    @Inject(method = "render(Lorg/joml/Matrix4f;J)V", at = @At("HEAD"), cancellable = true, require = 0, remap = false)
-    private void tensuraTno$beginRender(Matrix4f matrix, long now, CallbackInfo ci) {
+    @WrapMethod(method = "render(Lorg/joml/Matrix4f;J)V", require = 0)
+    private void tensuraTno$renderImpact(Matrix4f matrix, long now, Operation<Void> original) {
+        if (!MoreSkillsAlbisVinaVfxOptimizer.isImpactVisible(this.origin, this.visualRadius)) return;
         if (++this.tensuraTno$surfaceGeneration == 0) {
             java.util.Arrays.fill(this.tensuraTno$surfaceGenerations, 0);
             this.tensuraTno$surfaceGeneration = 1;
         }
-        if (!MoreSkillsAlbisVinaVfxOptimizer.isImpactVisible(this.origin, this.visualRadius)) {
-            ci.cancel();
+
+        this.tensuraTno$surfaceHint = this.baseY;
+        try {
+            original.call(matrix, now);
+        } finally {
+            this.tensuraTno$surfaceHint = Double.NaN;
         }
     }
 
     @Inject(method = "sampleSurfaceY(DDD)D", at = @At("HEAD"), cancellable = true, require = 0, remap = false)
     private void tensuraTno$reuseSurfaceY(double x, double z, double yHint, CallbackInfoReturnable<Double> cir) {
+        if (yHint != this.tensuraTno$surfaceHint) return;
         int slot = this.tensuraTno$surfaceSlot(Mth.floor(x), Mth.floor(z));
         long key = tensuraTno$surfaceKey(Mth.floor(x), Mth.floor(z));
         if (this.tensuraTno$surfaceGenerations[slot] == this.tensuraTno$surfaceGeneration
@@ -49,6 +58,7 @@ public abstract class MoreSkillsAlbisVinaImpactOptimizationMixin {
 
     @Inject(method = "sampleSurfaceY(DDD)D", at = @At("RETURN"), require = 0, remap = false)
     private void tensuraTno$cacheSurfaceY(double x, double z, double yHint, CallbackInfoReturnable<Double> cir) {
+        if (yHint != this.tensuraTno$surfaceHint) return;
         int slot = this.tensuraTno$surfaceSlot(Mth.floor(x), Mth.floor(z));
         this.tensuraTno$surfaceKeys[slot] = tensuraTno$surfaceKey(Mth.floor(x), Mth.floor(z));
         this.tensuraTno$surfaceValues[slot] = cir.getReturnValue();

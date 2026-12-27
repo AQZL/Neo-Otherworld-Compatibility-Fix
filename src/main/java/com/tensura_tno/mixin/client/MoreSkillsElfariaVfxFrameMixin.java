@@ -1,7 +1,6 @@
 package com.tensura_tno.mixin.client;
 
 import com.tensura_tno.client.compat.MoreSkillsElfariaVfxOptimizer;
-import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
@@ -37,15 +36,5 @@ public abstract class MoreSkillsElfariaVfxFrameMixin {
         if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_TRANSLUCENT_BLOCKS) {
             MoreSkillsElfariaVfxOptimizer.endFrame();
         }
-    }
-
-    @Inject(
-            method = "onClientTick(Lnet/neoforged/neoforge/client/event/ClientTickEvent$Post;)V",
-            at = @At("HEAD"),
-            require = 0,
-            remap = false
-    )
-    private static void tensuraTno$clearOldWorldEffects(ClientTickEvent.Post event, CallbackInfo ci) {
-        MoreSkillsElfariaVfxOptimizer.observeClientLevel();
     }
 }
